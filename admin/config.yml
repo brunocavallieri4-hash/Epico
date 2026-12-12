@@ -2,7 +2,7 @@
 # Cada cambio guardado hace un commit en GitHub y el sitio se vuelve a publicar solo.
 backend:
   name: github
-  repo: OWNER/REPO          # ← reemplazar, ej: brunocavallieri4-hash/epico
+  repo: brunocavallieri4-hash/epico
   branch: main
   base_url: https://OAUTH-PROXY.example.com   # ← proxy OAuth (ver README)
 
