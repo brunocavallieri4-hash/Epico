@@ -1,0 +1,34 @@
+{
+  "nombre": "Épico",
+  "url": "https://epico.example.com",
+  "titulo": "Épico · Consultora integral de marketing en Córdoba",
+  "descripcion": "Consultora integral de marketing: branding, diseño, redes, publicidad, web, dirección comercial y finanzas con un solo equipo. Desde Córdoba para clientes de todo el mundo.",
+  "whatsapp": "5493510000000",
+  "email": "hola@epico.example.com",
+  "instagram": "https://www.instagram.com/epico.consultora/",
+  "direccion": "San Lorenzo 47",
+  "ciudad": "Córdoba",
+  "provincia": "Córdoba",
+  "pais": "AR",
+  "lat": -31.4192,
+  "lng": -64.1859,
+  "ga4": "",
+  "gtm": "",
+  "metaPixel": "",
+  "hero": {
+    "etiqueta": "Consultora integral de marketing",
+    "titulo": "Tu negocio, de punta a punta",
+    "acento": "con un solo equipo.",
+    "bajada": "Resolvemos problemas de negocio completos: desde cómo te ven hasta cómo cierran tus números. Branding, contenido, publicidad, web, ventas y finanzas, coordinados por Épico."
+  },
+  "mensajes": {
+    "hero": "Hola Épico, quiero agendar una reunión para contarles sobre mi negocio.",
+    "propuesta": "Hola Épico, me interesa trabajar con un equipo integral. ¿Podemos agendar una reunión?",
+    "servicios": "Hola Épico, vi sus servicios y quiero agendar una reunión.",
+    "servicio": "Hola Épico, quiero consultar por el servicio de {servicio}.",
+    "caso": "Hola Épico, vi el caso de {caso} y me gustaría algo parecido para mi negocio.",
+    "casos": "Hola Épico, vi sus casos de éxito y quiero agendar una reunión.",
+    "cierre": "Hola Épico, quiero agendar una reunión.",
+    "flotante": "Hola Épico, les escribo desde la sección {seccion} de su web."
+  }
+}

@@ -1,0 +1,137 @@
+# Panel de contenido de Épico (Decap CMS).
+# Cada cambio guardado hace un commit en GitHub y el sitio se vuelve a publicar solo.
+backend:
+  name: github
+  repo: OWNER/REPO          # ← reemplazar, ej: brunocavallieri4-hash/epico
+  branch: main
+  base_url: https://OAUTH-PROXY.example.com   # ← proxy OAuth (ver README)
+
+locale: es
+media_folder: uploads
+public_folder: /uploads
+
+collections:
+  - name: contenido
+    label: Contenido de la página
+    files:
+      - name: casos
+        label: Casos de éxito y logos
+        file: content/casos.json
+        fields:
+          - name: casos
+            label: Casos
+            label_singular: Caso
+            widget: list
+            summary: "{{fields.cliente}} — {{fields.rubro}}"
+            fields:
+              - { name: borrador, label: "Espacio reservado (oculta el botón de WhatsApp)", widget: boolean, default: false }
+              - { name: cliente, label: Cliente, widget: string }
+              - { name: rubro, label: Rubro, widget: string }
+              - { name: imagen, label: "Logo o foto", widget: image, required: false }
+              - { name: desafio, label: Desafío, widget: text }
+              - { name: solucion, label: Qué hicimos, widget: text }
+              - { name: resultado, label: Resultado, widget: string }
+              - { name: servicios, label: Servicios usados, widget: list, field: { name: servicio, label: Servicio, widget: string } }
+              - { name: testimonio, label: "Testimonio (opcional)", widget: text, required: false }
+              - { name: autor, label: "Autor del testimonio", widget: string, required: false }
+          - name: logos
+            label: Logos de clientes
+            widget: list
+            required: false
+            fields:
+              - { name: nombre, label: Marca, widget: string }
+              - { name: imagen, label: Logo, widget: image }
+
+      - name: servicios
+        label: Servicios
+        file: content/servicios.json
+        fields:
+          - name: grupos
+            label: Grupos
+            widget: list
+            summary: "{{fields.nombre}}"
+            fields:
+              - { name: id, label: "ID (sin espacios)", widget: string }
+              - { name: nombre, label: Nombre del grupo, widget: string }
+              - { name: bajada, label: Bajada, widget: string }
+              - name: servicios
+                label: Servicios
+                widget: list
+                summary: "{{fields.nombre}}"
+                fields:
+                  - { name: nombre, label: Nombre, widget: string }
+                  - { name: descripcion, label: Descripción corta, widget: text }
+
+      - name: equipo
+        label: Nosotros y proceso
+        file: content/equipo.json
+        fields:
+          - { name: titulo, label: Título, widget: string }
+          - { name: texto, label: Texto, widget: text }
+          - name: personas
+            label: Equipo
+            widget: list
+            summary: "{{fields.nombre}} — {{fields.rol}}"
+            fields:
+              - { name: nombre, label: Nombre, widget: string }
+              - { name: rol, label: Rol, widget: string }
+              - { name: foto, label: Foto, widget: image, required: false }
+          - name: proceso
+            label: Cómo trabajamos (pasos)
+            widget: list
+            fields:
+              - { name: titulo, label: Paso, widget: string }
+              - { name: texto, label: Descripción, widget: text }
+
+      - name: faq
+        label: Preguntas frecuentes
+        file: content/faq.json
+        fields:
+          - name: preguntas
+            label: Preguntas
+            widget: list
+            summary: "{{fields.pregunta}}"
+            fields:
+              - { name: pregunta, label: Pregunta, widget: string }
+              - { name: respuesta, label: Respuesta, widget: text }
+
+      - name: site
+        label: Datos generales, contacto y mensajes
+        file: content/site.json
+        fields:
+          - { name: nombre, label: Nombre, widget: string }
+          - { name: url, label: "URL del sitio (sin / final)", widget: string }
+          - { name: titulo, label: "Título para Google", widget: string }
+          - { name: descripcion, label: "Descripción para Google", widget: text }
+          - { name: whatsapp, label: "WhatsApp (solo números, con código de país, ej 5493511234567)", widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: instagram, label: Instagram (URL), widget: string }
+          - { name: direccion, label: Dirección, widget: string }
+          - { name: ciudad, label: Ciudad, widget: string }
+          - { name: provincia, label: Provincia, widget: string }
+          - { name: pais, label: "País (código)", widget: string }
+          - { name: lat, label: Latitud, widget: number, value_type: float }
+          - { name: lng, label: Longitud, widget: number, value_type: float }
+          - { name: ga4, label: "Google Analytics 4 (G-XXXX)", widget: string, required: false }
+          - { name: gtm, label: "Google Tag Manager (GTM-XXXX)", widget: string, required: false }
+          - { name: metaPixel, label: "Meta Pixel (solo si hay anuncios en Meta)", widget: string, required: false }
+          - name: hero
+            label: Primer pantallazo
+            widget: object
+            fields:
+              - { name: etiqueta, label: Etiqueta, widget: string }
+              - { name: titulo, label: Título, widget: string }
+              - { name: acento, label: "Acento (en itálica)", widget: string }
+              - { name: bajada, label: Bajada, widget: text }
+          - name: mensajes
+            label: "Mensajes precargados de WhatsApp ({servicio}, {caso} y {seccion} se completan solos)"
+            widget: object
+            fields:
+              - { name: hero, label: Desde el inicio, widget: string }
+              - { name: propuesta, label: Desde propuesta, widget: string }
+              - { name: servicios, label: Después de servicios, widget: string }
+              - { name: servicio, label: Servicio puntual, widget: string }
+              - { name: caso, label: Caso de éxito puntual, widget: string }
+              - { name: casos, label: Después de casos, widget: string }
+              - { name: cierre, label: Cierre, widget: string }
+              - { name: flotante, label: Botón flotante, widget: string }

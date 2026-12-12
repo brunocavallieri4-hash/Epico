@@ -1,0 +1,41 @@
+{
+  "casos": [
+    {
+      "borrador": true,
+      "cliente": "Cliente a confirmar",
+      "rubro": "Rubro",
+      "imagen": "",
+      "desafio": "Espacio reservado para el desafío del cliente.",
+      "solucion": "Espacio reservado para lo que hizo Épico.",
+      "resultado": "Resultado a confirmar",
+      "servicios": ["Branding", "Community management"],
+      "testimonio": "",
+      "autor": ""
+    },
+    {
+      "borrador": true,
+      "cliente": "Cliente a confirmar",
+      "rubro": "Rubro",
+      "imagen": "",
+      "desafio": "Espacio reservado para el desafío del cliente.",
+      "solucion": "Espacio reservado para lo que hizo Épico.",
+      "resultado": "Resultado a confirmar",
+      "servicios": ["Meta Ads / Google Ads", "Creación web"],
+      "testimonio": "",
+      "autor": ""
+    },
+    {
+      "borrador": true,
+      "cliente": "Cliente a confirmar",
+      "rubro": "Rubro",
+      "imagen": "",
+      "desafio": "Espacio reservado para el desafío del cliente.",
+      "solucion": "Espacio reservado para lo que hizo Épico.",
+      "resultado": "Resultado a confirmar",
+      "servicios": ["Dirección comercial", "Finanzas"],
+      "testimonio": "",
+      "autor": ""
+    }
+  ],
+  "logos": []
+}
