@@ -8,7 +8,7 @@ backend:
 
 locale: es
 media_folder: uploads
-public_folder: /uploads
+public_folder: uploads   # relativa, funciona en github.io/epico y en dominio propio
 
 collections:
   - name: contenido
