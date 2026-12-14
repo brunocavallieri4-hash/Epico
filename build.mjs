@@ -1,5 +1,6 @@
 // Genera el sitio estático en /dist a partir de /content (editable desde /admin).
 // Sin dependencias: `node build.mjs`
+import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync } from "node:fs";
 
 const read = (f) => JSON.parse(readFileSync(`content/${f}.json`, "utf8"));
@@ -9,6 +10,7 @@ const { casos = [], logos = [] } = read("casos");
 const equipo = read("equipo");
 const { preguntas } = read("faq");
 
+const ver = (f) => createHash("md5").update(readFileSync(`src/${f}`)).digest("hex").slice(0, 8);
 const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const slug = (s) =>
@@ -188,7 +190,7 @@ const html = `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Instrument+Serif:ital@1&display=swap">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=${ver("css/styles.css")}">
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
 <script type="application/ld+json">${JSON.stringify(faqld)}</script>
 <script>window.EPICO=${JSON.stringify({ whatsapp: site.whatsapp, mensajes: site.mensajes })};</script>
@@ -287,7 +289,7 @@ ${pixel}
     <div class="wrap team__grid">
       <div>
         <p class="kicker">Nosotros</p>
-        <h2 class="h2">${esc(equipo.titulo)} <em>/</em></h2>
+        <h2 class="h2">${esc(equipo.titulo)}&nbsp;<em>/</em></h2>
         <p class="team__text">${esc(equipo.texto)}</p>
       </div>
       <div class="people">${teamHtml}</div>
@@ -343,7 +345,7 @@ ${pixel}
 </dialog>
 
 <script src="js/qrcode.js" defer></script>
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v=${ver("js/main.js")}" defer></script>
 </body>
 </html>
 `;

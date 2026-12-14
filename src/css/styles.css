@@ -181,7 +181,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; text-trans
 .person__ph { display: grid; place-items: center; color: rgba(255, 255, 255, 0.25); }
 .person figcaption { margin-top: 12px; display: grid; }
 .person figcaption span { color: var(--muted); font-size: 14px; }
-@media (min-width: 900px) { .team__grid { grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; } }
+@media (min-width: 900px) { .team__grid { grid-template-columns: 1fr 1.15fr; gap: 72px; align-items: center; } }
 
 /* FAQ */
 .faq { padding: clamp(72px, 10vw, 130px) 0; }
