@@ -6,9 +6,12 @@
       "rubro": "Rubro",
       "imagen": "",
       "desafio": "Espacio reservado para el desafío del cliente.",
-      "solucion": "Espacio reservado para lo que hizo Épico.",
+      "solucion": "Espacio reservado para lo que hizo ÉPICO.",
       "resultado": "Resultado a confirmar",
-      "servicios": ["Branding", "Community management"],
+      "servicios": [
+        "Branding",
+        "Community management"
+      ],
       "testimonio": "",
       "autor": ""
     },
@@ -18,9 +21,12 @@
       "rubro": "Rubro",
       "imagen": "",
       "desafio": "Espacio reservado para el desafío del cliente.",
-      "solucion": "Espacio reservado para lo que hizo Épico.",
+      "solucion": "Espacio reservado para lo que hizo ÉPICO.",
       "resultado": "Resultado a confirmar",
-      "servicios": ["Meta Ads / Google Ads", "Creación web"],
+      "servicios": [
+        "Meta Ads / Google Ads",
+        "Creación web"
+      ],
       "testimonio": "",
       "autor": ""
     },
@@ -30,12 +36,25 @@
       "rubro": "Rubro",
       "imagen": "",
       "desafio": "Espacio reservado para el desafío del cliente.",
-      "solucion": "Espacio reservado para lo que hizo Épico.",
+      "solucion": "Espacio reservado para lo que hizo ÉPICO.",
       "resultado": "Resultado a confirmar",
-      "servicios": ["Dirección comercial", "Finanzas"],
+      "servicios": [
+        "Dirección comercial",
+        "Finanzas"
+      ],
       "testimonio": "",
       "autor": ""
     }
   ],
-  "logos": []
+  "logos": [],
+  "titulo": "Cada caso, una historia épica.",
+  "bajada": "Antes y después de negocios reales, contados con números de negocio: ventas, clientes y margen.",
+  "rubros": [
+    "Gastronomía",
+    "Deporte y suplementos",
+    "Salud y estética",
+    "Inmobiliaria",
+    "Turismo",
+    "Retail"
+  ]
 }

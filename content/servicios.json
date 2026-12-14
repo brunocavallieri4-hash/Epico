@@ -81,8 +81,8 @@
       "aliado": {
         "nombre": "Vertiq Consulting",
         "url": "https://vertiqconsulting.com.ar",
-        "titulo": "Los números de tu negocio, con",
-        "texto": "Para dirección comercial y finanzas trabajamos junto a Vertiq Consulting, consultora cordobesa de acompañamiento financiero y de gestión. Épico se ocupa de cómo te ven y cómo vendés; Vertiq, de que los números cierren. Un solo equipo, de punta a punta.",
+        "titulo": "Cuando los números piden más, sumamos a",
+        "texto": "Para valuaciones, financiamiento, impuestos o una dirección financiera dedicada, trabajamos junto a Vertiq Consulting, consultora cordobesa de acompañamiento financiero y de gestión. Vos seguís hablando con ÉPICO; detrás, se suma un equipo más.",
         "datos": [
           {
             "valor": "10",
@@ -109,5 +109,35 @@
         ]
       }
     }
-  ]
+  ],
+  "titulo": "Una puerta de entrada y tres niveles de acompañamiento.",
+  "entrada": {
+    "etiqueta": "Puerta de entrada",
+    "titulo": "Diagnóstico ÉPICO",
+    "texto": "Relevamiento 360 de lo comercial, lo financiero y la comunicación, un informe y una reunión de devolución con los 3 socios.",
+    "nota": "Pago único. Si después contratás un plan, se descuenta.",
+    "boton": "Quiero mi diagnóstico"
+  },
+  "niveles": [
+    {
+      "etiqueta": "Nivel 1",
+      "titulo": "Comunicación",
+      "texto": "Redes, contenido y reportes, más una revisión comercial por trimestre.",
+      "suma": ""
+    },
+    {
+      "etiqueta": "Nivel 2",
+      "titulo": "Crecimiento",
+      "texto": "asesoría comercial: precios, ventas, propuestas y atención.",
+      "suma": "Todo lo anterior +"
+    },
+    {
+      "etiqueta": "Nivel 3",
+      "titulo": "Integral",
+      "texto": "asesoría financiera y una mesa mensual con los 3 socios.",
+      "suma": "Todo lo anterior +"
+    }
+  ],
+  "regla": "Nadie entra a ÉPICO “solo por redes”: hasta el primer nivel incluye asesoría. Medimos en ventas, clientes y margen. Los likes son un medio, no el objetivo.",
+  "areasTitulo": "Lo que hacemos dentro de cada nivel"
 }

@@ -1,9 +1,28 @@
 {
   "preguntas": [
-    { "pregunta": "¿Trabajan solo con empresas de Córdoba?", "respuesta": "No. Tenemos base en San Lorenzo 47, Córdoba, y trabajamos con clientes de cualquier parte del mundo por videollamada." },
-    { "pregunta": "¿Tengo que contratar todos los servicios?", "respuesta": "No. Podés empezar por lo que más te urge. La ventaja es que, si después necesitás más, ya tenés un equipo que conoce tu negocio." },
-    { "pregunta": "¿Cuánto cuesta?", "respuesta": "Depende de lo que necesites. Después de la primera reunión te armamos una propuesta a medida con alcance y valores claros." },
-    { "pregunta": "¿Cómo es la primera reunión?", "respuesta": "Es una charla para conocer tu negocio y entender el problema. Nos escribís por WhatsApp y coordinamos día y horario." },
-    { "pregunta": "Mi negocio es chico, ¿igual me sirve?", "respuesta": "Sí. Trabajamos con comercios y empresas de distintos tamaños y adaptamos el plan a tu etapa." }
+    {
+      "pregunta": "¿Trabajan solo con empresas de Córdoba?",
+      "respuesta": "No. Tenemos base en San Lorenzo 47, Córdoba, y trabajamos con clientes de cualquier parte del mundo por videollamada."
+    },
+    {
+      "pregunta": "¿Me pueden manejar solo las redes?",
+      "respuesta": "No. Hasta el primer nivel incluye una revisión comercial, porque las redes solas no venden. Nuestro trabajo es que tu negocio crezca, y las redes son una de las herramientas."
+    },
+    {
+      "pregunta": "¿Qué es el Diagnóstico ÉPICO?",
+      "respuesta": "Un relevamiento 360 de lo comercial, lo financiero y la comunicación de tu negocio. Te entregamos un informe y lo repasamos con vos en una reunión con los 3 socios."
+    },
+    {
+      "pregunta": "¿Cuánto cuesta?",
+      "respuesta": "Depende del nivel de acompañamiento. La puerta de entrada es el Diagnóstico ÉPICO, de pago único: si después contratás un plan, se descuenta."
+    },
+    {
+      "pregunta": "¿Cómo es la primera reunión?",
+      "respuesta": "Es una charla para conocer tu negocio y ver por dónde empezar. Nos escribís por WhatsApp y coordinamos día y horario."
+    },
+    {
+      "pregunta": "Mi negocio es chico, ¿igual me sirve?",
+      "respuesta": "Sí. Trabajamos con comercios y empresas de distintos tamaños y adaptamos el plan a tu etapa."
+    }
   ]
 }

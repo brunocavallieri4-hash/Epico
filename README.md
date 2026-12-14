@@ -1,6 +1,13 @@
-# Épico · Landing institucional
+# ÉPICO · Landing institucional (marca 2027)
 
 Sitio estático generado a partir del PRD. Todo el contenido vive en `content/*.json` y se edita desde un panel sin código (`/admin`). En cada cambio, GitHub Actions vuelve a generar el sitio y lo publica en GitHub Pages.
+
+## Marca 2027
+La web sigue el *Manual de marca 1.0* y el plan *ÉPICO 2027*: concepto “Cada negocio tiene su épica”, paleta Negro Épico #16151C, Hueso #F4F1EA, Naranja Épico #FF5A36 y Gris Piedra #8E8996, Source Serif 4 para títulos e Inter para textos.
+
+Secciones: inicio con foto de los socios · cinta · quiénes somos (agencias / consultoras / ÉPICO) · socios (la foto se revela con un círculo al pasar el mouse o tocar) · diferencial (diagrama de las tres miradas) · Método ÉPICO (la línea se llena al hacer scroll) · Diagnóstico + 3 niveles + 11 áreas + alianza con Vertiq · casos · frase y tono · FAQ · cierre naranja · pie con contacto y mapa.
+
+Las fotos de los socios están en `src/img/socios/` y se pueden cambiar desde el panel.
 
 ## Estructura
 ```

@@ -1,48 +1,120 @@
 {
-  "titulo": "Somos Épico",
-  "texto": "Una consultora joven, cercana y sin vueltas. Trabajamos como parte de tu equipo: entendemos tu negocio, te decimos lo que vemos y nos ocupamos de que las cosas pasen. Estamos en Córdoba y trabajamos con clientes de cualquier parte del mundo.",
+  "nosotros": {
+    "titulo": "Mirada de negocio y ejecución, en la misma mesa.",
+    "texto": "Somos tres socios con tres miradas: comercial, financiera y publicitaria. Miramos el negocio entero, no solo el feed. Asesoramos, ejecutamos y acompañamos tus decisiones.",
+    "comparacion": [
+      {
+        "titulo": "Las agencias",
+        "texto": "Ejecutan, pero no miran los números."
+      },
+      {
+        "titulo": "Las consultoras",
+        "texto": "Miran los números, pero no ejecutan."
+      },
+      {
+        "titulo": "ÉPICO",
+        "texto": "Hacemos las dos cosas, y te acompañamos de cerca."
+      }
+    ]
+  },
+  "titulo": "Tres socios, tres miradas sobre el mismo negocio.",
+  "texto": "Comercial, financiera y publicitaria, sentadas en la misma mesa con vos. Conocé quién está detrás de cada una.",
   "personas": [
     {
-      "nombre": "D.I. Abril Ayelén Gugger",
-      "rol": "Cofundadora",
-      "telefono": "+54 9 3513251004",
-      "email": "abrilgugger@gmail.com",
-      "ciudad": "Córdoba, Argentina",
-      "foto": ""
-    },
-    {
       "nombre": "D.I. Candela Aylén Gugger",
-      "rol": "Cofundadora",
+      "corto": "Candela",
+      "rol": "Socia · Área publicitaria",
+      "area": "pub",
+      "descripcion": "Cómo se ve y cómo se cuenta tu negocio: marca, redes, contenido, pauta y comunicación.",
       "telefono": "+54 9 3513252753",
       "email": "caylengugger@gmail.com",
-      "ciudad": "Córdoba, Argentina",
-      "foto": ""
+      "foto": "img/socios/candela.jpg"
     },
     {
       "nombre": "Mgtr. Agustín Cavallieri",
-      "rol": "Cofundador",
+      "corto": "Agustín",
+      "rol": "Socio · Área financiera",
+      "area": "fin",
+      "descripcion": "Que los números cierren: costos, márgenes, rentabilidad y una inversión en marketing que se recupera.",
       "telefono": "+54 9 3512101101",
       "email": "acavallieri45@gmail.com",
-      "ciudad": "Córdoba, Argentina",
-      "foto": ""
+      "foto": "img/socios/agustin.jpg"
+    },
+    {
+      "nombre": "D.I. Abril Ayelén Gugger",
+      "corto": "Abril",
+      "rol": "Socia · Área comercial",
+      "area": "com",
+      "descripcion": "Cómo vender más y mejor: precios, canales, propuestas, equipo de ventas y atención al cliente.",
+      "telefono": "+54 9 3513251004",
+      "email": "abrilgugger@gmail.com",
+      "foto": "img/socios/abril.jpg"
     }
   ],
-  "proceso": [
+  "diferencial": {
+    "titulo": "Las agencias miran una parte. Nosotros, el negocio entero.",
+    "miradas": [
+      {
+        "id": "com",
+        "titulo": "Mirada comercial",
+        "texto": "Cómo vender más y mejor: precios, canales, propuestas, equipo de ventas y atención al cliente."
+      },
+      {
+        "id": "fin",
+        "titulo": "Mirada financiera",
+        "texto": "Que los números cierren: costos, márgenes, rentabilidad y una inversión en marketing que se recupera."
+      },
+      {
+        "id": "pub",
+        "titulo": "Mirada publicitaria",
+        "texto": "Cómo se ve y cómo se cuenta tu negocio: marca, redes, contenido, pauta y comunicación."
+      }
+    ],
+    "cierre": "Las tres miradas se sientan juntas con vos. No son tres servicios sueltos, es un solo equipo pensando tu negocio entero."
+  },
+  "metodo": {
+    "titulo": "Cuatro etapas, un mismo camino.",
+    "etapas": [
+      {
+        "etiqueta": "El punto de partida",
+        "titulo": "Diagnóstico",
+        "texto": "Relevamos lo comercial, lo financiero y la comunicación.",
+        "entregable": "Informe 360"
+      },
+      {
+        "etiqueta": "El mapa",
+        "titulo": "Plan",
+        "texto": "Objetivos de negocio, prioridades y acciones por trimestre.",
+        "entregable": "Hoja de ruta"
+      },
+      {
+        "etiqueta": "La travesía",
+        "titulo": "Acción",
+        "texto": "Ejecutamos y acompañamos: redes, pauta, ventas y números.",
+        "entregable": "Reporte mensual"
+      },
+      {
+        "etiqueta": "La conquista",
+        "titulo": "Resultados",
+        "texto": "Medimos contra los objetivos de negocio y ajustamos.",
+        "entregable": "Mesa trimestral"
+      }
+    ],
+    "cierre": "Cada trimestre es un nuevo capítulo de la historia de tu negocio."
+  },
+  "frase": "Lo épico no es lo que hacemos. Es lo que logran nuestros clientes.",
+  "tono": [
     {
-      "titulo": "Nos escribís",
-      "texto": "Por WhatsApp, con lo que tengas en mente. Te respondemos para coordinar día y horario."
+      "titulo": "Cercanos",
+      "texto": "“Sentémonos a mirar tus números.”"
     },
     {
-      "titulo": "Reunión de diagnóstico",
-      "texto": "Escuchamos tu negocio: qué vendés, a quién, qué funciona y qué no."
+      "titulo": "Directos",
+      "texto": "“Te decimos lo que vemos, aunque no te guste.”"
     },
     {
-      "titulo": "Propuesta a medida",
-      "texto": "Te mostramos qué haríamos, en qué orden y con qué objetivos."
-    },
-    {
-      "titulo": "Manos a la obra",
-      "texto": "Arrancamos con un solo equipo coordinando todas las áreas."
+      "titulo": "Con fundamento",
+      "texto": "“Esto te trae más clientes, y así lo vamos a medir.”"
     }
   ]
 }

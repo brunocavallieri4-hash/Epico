@@ -1,8 +1,8 @@
 {
-  "nombre": "Épico",
+  "nombre": "ÉPICO",
   "url": "https://epicoconsultora.com.ar",
-  "titulo": "Épico · Consultora integral de marketing en Córdoba",
-  "descripcion": "Consultora integral de marketing: branding, diseño, redes, publicidad, web, dirección comercial y finanzas con un solo equipo. Desde Córdoba para clientes de todo el mundo.",
+  "titulo": "ÉPICO · Cada negocio tiene su épica · Consultora de marketing integral en Córdoba",
+  "descripcion": "Cada negocio tiene su épica. Estrategia comercial, financiera y de comunicación, en un solo equipo. Consultora de marketing integral en Córdoba, Argentina.",
   "whatsapp": "5493512101101",
   "email": "epicocreacion@gmail.com",
   "instagram": "https://www.instagram.com/epico.consultora/",
@@ -16,19 +16,30 @@
   "gtm": "",
   "metaPixel": "",
   "hero": {
-    "etiqueta": "Consultora integral de marketing",
-    "titulo": "Tu negocio, de punta a punta",
-    "acento": "con un solo equipo.",
-    "bajada": "Resolvemos problemas de negocio completos: desde cómo te ven hasta cómo cierran tus números. Branding, contenido, publicidad, web, ventas y finanzas, coordinados por Épico."
+    "etiqueta": "Consultora de marketing integral",
+    "titulo": "Cada negocio tiene su épica.",
+    "bajada": "No manejamos tus redes.",
+    "destacado": "Te acompañamos a hacer crecer tu negocio.",
+    "cierre": "Estrategia comercial, financiera y de comunicación, en un solo equipo."
   },
   "mensajes": {
-    "hero": "Hola Épico, quiero agendar una reunión para contarles sobre mi negocio.",
-    "propuesta": "Hola Épico, me interesa trabajar con un equipo integral. ¿Podemos agendar una reunión?",
-    "servicios": "Hola Épico, vi sus servicios y quiero agendar una reunión.",
-    "servicio": "Hola Épico, quiero consultar por el servicio de {servicio}.",
-    "caso": "Hola Épico, vi el caso de {caso} y me gustaría algo parecido para mi negocio.",
-    "casos": "Hola Épico, vi sus casos de éxito y quiero agendar una reunión.",
-    "cierre": "Hola Épico, quiero agendar una reunión.",
-    "flotante": "Hola Épico, les escribo desde la sección {seccion} de su web."
-  }
+    "hero": "Hola ÉPICO, quiero pedir una consultoría para mi negocio.",
+    "nav": "Hola ÉPICO, quiero pedir una consultoría para mi negocio.",
+    "socio": "Hola {socio}, vi la web de ÉPICO y quiero hacerte una consulta.",
+    "diagnostico": "Hola ÉPICO, quiero pedir un Diagnóstico ÉPICO para mi negocio.",
+    "nivel": "Hola ÉPICO, quiero saber más sobre el nivel {servicio}.",
+    "servicio": "Hola ÉPICO, quiero consultar por {servicio}.",
+    "caso": "Hola ÉPICO, vi el caso de {caso} y quiero algo así para mi negocio.",
+    "casos": "Hola ÉPICO, vi sus casos y quiero pedir una consultoría.",
+    "cierre": "Hola ÉPICO, quiero pedir una consultoría para mi negocio.",
+    "flotante": "Hola ÉPICO, les escribo desde la sección {seccion} de su web."
+  },
+  "cinta": [
+    "Cada negocio tiene su épica",
+    "Tres socios, tres miradas",
+    "Comercial",
+    "Financiera",
+    "Publicitaria",
+    "Sentémonos a mirar tus números"
+  ]
 }

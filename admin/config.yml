@@ -1,4 +1,4 @@
-# Panel de contenido de Épico (Decap CMS).
+# Panel de contenido de ÉPICO (Decap CMS).
 # Cada cambio guardado hace un commit en GitHub y el sitio se vuelve a publicar solo.
 backend:
   name: github
@@ -8,51 +8,155 @@ backend:
 
 locale: es
 media_folder: uploads
-public_folder: uploads   # relativa, funciona en github.io/epico y en dominio propio
+public_folder: uploads   # relativa, funciona en github.io y en dominio propio
 
 collections:
   - name: contenido
     label: Contenido de la página
     files:
-      - name: casos
-        label: Casos de éxito y logos
-        file: content/casos.json
+      - name: site
+        label: "Inicio, contacto y mensajes de WhatsApp"
+        file: content/site.json
         fields:
-          - name: casos
-            label: Casos
-            label_singular: Caso
-            widget: list
-            summary: "{{fields.cliente}} — {{fields.rubro}}"
+          - { name: nombre, label: Nombre, widget: string }
+          - { name: url, label: "URL del sitio (sin / final)", widget: string }
+          - { name: titulo, label: "Título para Google", widget: string }
+          - { name: descripcion, label: "Descripción para Google", widget: text }
+          - { name: whatsapp, label: "WhatsApp general (solo números, con código de país)", widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: instagram, label: "Instagram (URL)", widget: string }
+          - { name: direccion, label: Dirección, widget: string }
+          - { name: ciudad, label: Ciudad, widget: string }
+          - { name: provincia, label: Provincia, widget: string }
+          - { name: pais, label: "País (código)", widget: string }
+          - { name: lat, label: Latitud, widget: number, value_type: float }
+          - { name: lng, label: Longitud, widget: number, value_type: float }
+          - { name: ga4, label: "Google Analytics 4 (G-XXXX)", widget: string, required: false }
+          - { name: gtm, label: "Google Tag Manager (GTM-XXXX)", widget: string, required: false }
+          - { name: metaPixel, label: "Meta Pixel (solo si hay anuncios en Meta)", widget: string, required: false }
+          - name: hero
+            label: Primer pantallazo
+            widget: object
             fields:
-              - { name: borrador, label: "Espacio reservado (oculta el botón de WhatsApp)", widget: boolean, default: false }
-              - { name: cliente, label: Cliente, widget: string }
-              - { name: rubro, label: Rubro, widget: string }
-              - { name: imagen, label: "Logo o foto", widget: image, required: false }
-              - { name: desafio, label: Desafío, widget: text }
-              - { name: solucion, label: Qué hicimos, widget: text }
-              - { name: resultado, label: Resultado, widget: string }
-              - { name: servicios, label: Servicios usados, widget: list, field: { name: servicio, label: Servicio, widget: string } }
-              - { name: testimonio, label: "Testimonio (opcional)", widget: text, required: false }
-              - { name: autor, label: "Autor del testimonio", widget: string, required: false }
-          - name: logos
-            label: Logos de clientes
-            widget: list
-            required: false
+              - { name: etiqueta, label: Volanta, widget: string }
+              - { name: titulo, label: Título, widget: string }
+              - { name: bajada, label: "Bajada (inicio)", widget: string }
+              - { name: destacado, label: "Bajada (parte en negrita)", widget: string }
+              - { name: cierre, label: "Bajada (final)", widget: string }
+          - { name: cinta, label: "Frases de la cinta naranja", widget: list }
+          - name: mensajes
+            label: "Mensajes precargados de WhatsApp ({servicio}, {caso}, {socio} y {seccion} se completan solos)"
+            widget: object
             fields:
-              - { name: nombre, label: Marca, widget: string }
-              - { name: imagen, label: Logo, widget: image }
+              - { name: hero, label: Inicio, widget: string }
+              - { name: nav, label: "Botón del menú", widget: string }
+              - { name: socio, label: "Teléfono de cada socio", widget: string }
+              - { name: diagnostico, label: "Diagnóstico ÉPICO", widget: string }
+              - { name: nivel, label: "Niveles", widget: string }
+              - { name: servicio, label: "Servicio / alianza", widget: string }
+              - { name: caso, label: "Caso de éxito", widget: string }
+              - { name: casos, label: "Casos (general)", widget: string }
+              - { name: cierre, label: Cierre, widget: string }
+              - { name: flotante, label: "Botón flotante y pie", widget: string }
+
+      - name: equipo
+        label: "Nosotros, socios, diferencial, método y frase"
+        file: content/equipo.json
+        fields:
+          - name: nosotros
+            label: Quiénes somos
+            widget: object
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - { name: texto, label: Texto, widget: text }
+              - name: comparacion
+                label: "Comparación (agencias / consultoras / ÉPICO)"
+                widget: list
+                fields:
+                  - { name: titulo, label: Título, widget: string }
+                  - { name: texto, label: Texto, widget: string }
+          - { name: titulo, label: "Socios: título", widget: string }
+          - { name: texto, label: "Socios: texto", widget: text }
+          - name: personas
+            label: Socios
+            label_singular: Socio
+            widget: list
+            summary: "{{fields.corto}} — {{fields.rol}}"
+            fields:
+              - { name: nombre, label: "Nombre completo (con título)", widget: string }
+              - { name: corto, label: "Nombre corto (en la foto)", widget: string }
+              - { name: rol, label: Rol, widget: string }
+              - { name: area, label: "Mirada", widget: select, options: [{ label: Comercial, value: com }, { label: Financiera, value: fin }, { label: Publicitaria, value: pub }], required: false }
+              - { name: descripcion, label: "Qué hace", widget: text }
+              - { name: telefono, label: "Teléfono (opcional)", widget: string, required: false }
+              - { name: email, label: "Email (opcional)", widget: string, required: false }
+              - { name: foto, label: "Foto (vertical 3:4)", widget: image, required: false }
+          - name: diferencial
+            label: Nuestro diferencial
+            widget: object
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - name: miradas
+                label: Las tres miradas
+                widget: list
+                fields:
+                  - { name: id, label: "ID (com, fin o pub)", widget: string }
+                  - { name: titulo, label: Título, widget: string }
+                  - { name: texto, label: Texto, widget: text }
+              - { name: cierre, label: "Diferencial real", widget: text }
+          - name: metodo
+            label: El Método ÉPICO
+            widget: object
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - name: etapas
+                label: Etapas
+                widget: list
+                fields:
+                  - { name: etiqueta, label: "Etiqueta (ej. El mapa)", widget: string }
+                  - { name: titulo, label: Título, widget: string }
+                  - { name: texto, label: Texto, widget: text }
+                  - { name: entregable, label: Entregable, widget: string, required: false }
+              - { name: cierre, label: "Cierre (después de “Y vuelve a empezar.”)", widget: string }
+          - { name: frase, label: "Frase destacada", widget: text }
+          - name: tono
+            label: "Tono (tres frases bajo la frase destacada)"
+            widget: list
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - { name: texto, label: Frase, widget: string }
 
       - name: servicios
-        label: Servicios
+        label: "Servicios, niveles, áreas y alianza"
         file: content/servicios.json
         fields:
+          - { name: titulo, label: Título, widget: string }
+          - name: entrada
+            label: "Puerta de entrada (Diagnóstico)"
+            widget: object
+            fields:
+              - { name: etiqueta, label: Etiqueta, widget: string }
+              - { name: titulo, label: Título, widget: string }
+              - { name: texto, label: Texto, widget: text }
+              - { name: nota, label: Nota, widget: string }
+              - { name: boton, label: Botón, widget: string }
+          - name: niveles
+            label: Niveles
+            widget: list
+            fields:
+              - { name: etiqueta, label: "Etiqueta (ej. Nivel 1)", widget: string }
+              - { name: titulo, label: Título, widget: string }
+              - { name: suma, label: "Prefijo (ej. Todo lo anterior +)", widget: string, required: false }
+              - { name: texto, label: Texto, widget: text }
+          - { name: regla, label: "Regla de oro", widget: text }
+          - { name: areasTitulo, label: "Título de las áreas", widget: string }
           - name: grupos
-            label: Grupos
+            label: Áreas de trabajo
             widget: list
             summary: "{{fields.nombre}}"
             fields:
               - { name: id, label: "ID (sin espacios)", widget: string }
-              - { name: nombre, label: Nombre del grupo, widget: string }
+              - { name: nombre, label: Nombre del área, widget: string }
               - { name: bajada, label: Bajada, widget: string }
               - name: aliado
                 label: "Aliado (opcional, ej. Vertiq en Negocio)"
@@ -62,7 +166,7 @@ collections:
                 fields:
                   - { name: nombre, label: Nombre, widget: string, required: false }
                   - { name: url, label: "Página web", widget: string, required: false }
-                  - { name: logo, label: "Logo del aliado (blanco, fondo transparente)", widget: image, required: false }
+                  - { name: logo, label: "Logo del aliado (claro, fondo transparente)", widget: image, required: false }
                   - { name: titulo, label: "Título (antes del nombre)", widget: string, required: false }
                   - { name: texto, label: Texto, widget: text, required: false }
                   - name: datos
@@ -81,29 +185,36 @@ collections:
                   - { name: nombre, label: Nombre, widget: string }
                   - { name: descripcion, label: Descripción corta, widget: text }
 
-      - name: equipo
-        label: Nosotros y proceso
-        file: content/equipo.json
+      - name: casos
+        label: Casos de éxito
+        file: content/casos.json
         fields:
           - { name: titulo, label: Título, widget: string }
-          - { name: texto, label: Texto, widget: text }
-          - name: personas
-            label: Equipo
+          - { name: bajada, label: Bajada, widget: text }
+          - name: casos
+            label: Casos
+            label_singular: Caso
             widget: list
-            summary: "{{fields.nombre}} — {{fields.rol}}"
+            summary: "{{fields.cliente}} — {{fields.rubro}}"
             fields:
-              - { name: nombre, label: Nombre, widget: string }
-              - { name: rol, label: Rol, widget: string }
-              - { name: telefono, label: "Teléfono (opcional)", widget: string, required: false }
-              - { name: email, label: "Email (opcional)", widget: string, required: false }
-              - { name: ciudad, label: "Ciudad (opcional)", widget: string, required: false }
-              - { name: foto, label: Foto, widget: image, required: false }
-          - name: proceso
-            label: Cómo trabajamos (pasos)
+              - { name: borrador, label: "Espacio reservado (oculta el botón de WhatsApp)", widget: boolean, default: false }
+              - { name: cliente, label: Cliente, widget: string }
+              - { name: rubro, label: Rubro, widget: string }
+              - { name: imagen, label: "Logo o foto", widget: image, required: false }
+              - { name: desafio, label: "El punto de partida", widget: text }
+              - { name: solucion, label: "La travesía (qué hicimos)", widget: text }
+              - { name: resultado, label: "La conquista (resultado con números)", widget: string }
+              - { name: servicios, label: Servicios usados, widget: list }
+              - { name: testimonio, label: "Testimonio (opcional)", widget: text, required: false }
+              - { name: autor, label: "Autor del testimonio", widget: string, required: false }
+          - { name: rubros, label: "Rubros (franja “Ya trabajamos con”)", widget: list, required: false }
+          - name: logos
+            label: Logos de clientes
             widget: list
+            required: false
             fields:
-              - { name: titulo, label: Paso, widget: string }
-              - { name: texto, label: Descripción, widget: text }
+              - { name: nombre, label: Marca, widget: string }
+              - { name: imagen, label: Logo, widget: image }
 
       - name: faq
         label: Preguntas frecuentes
@@ -116,44 +227,3 @@ collections:
             fields:
               - { name: pregunta, label: Pregunta, widget: string }
               - { name: respuesta, label: Respuesta, widget: text }
-
-      - name: site
-        label: Datos generales, contacto y mensajes
-        file: content/site.json
-        fields:
-          - { name: nombre, label: Nombre, widget: string }
-          - { name: url, label: "URL del sitio (sin / final)", widget: string }
-          - { name: titulo, label: "Título para Google", widget: string }
-          - { name: descripcion, label: "Descripción para Google", widget: text }
-          - { name: whatsapp, label: "WhatsApp (solo números, con código de país, ej 5493511234567)", widget: string }
-          - { name: email, label: Email, widget: string }
-          - { name: instagram, label: Instagram (URL), widget: string }
-          - { name: direccion, label: Dirección, widget: string }
-          - { name: ciudad, label: Ciudad, widget: string }
-          - { name: provincia, label: Provincia, widget: string }
-          - { name: pais, label: "País (código)", widget: string }
-          - { name: lat, label: Latitud, widget: number, value_type: float }
-          - { name: lng, label: Longitud, widget: number, value_type: float }
-          - { name: ga4, label: "Google Analytics 4 (G-XXXX)", widget: string, required: false }
-          - { name: gtm, label: "Google Tag Manager (GTM-XXXX)", widget: string, required: false }
-          - { name: metaPixel, label: "Meta Pixel (solo si hay anuncios en Meta)", widget: string, required: false }
-          - name: hero
-            label: Primer pantallazo
-            widget: object
-            fields:
-              - { name: etiqueta, label: Etiqueta, widget: string }
-              - { name: titulo, label: Título, widget: string }
-              - { name: acento, label: "Acento (en itálica)", widget: string }
-              - { name: bajada, label: Bajada, widget: text }
-          - name: mensajes
-            label: "Mensajes precargados de WhatsApp ({servicio}, {caso} y {seccion} se completan solos)"
-            widget: object
-            fields:
-              - { name: hero, label: Desde el inicio, widget: string }
-              - { name: propuesta, label: Desde propuesta, widget: string }
-              - { name: servicios, label: Después de servicios, widget: string }
-              - { name: servicio, label: Servicio puntual, widget: string }
-              - { name: caso, label: Caso de éxito puntual, widget: string }
-              - { name: casos, label: Después de casos, widget: string }
-              - { name: cierre, label: Cierre, widget: string }
-              - { name: flotante, label: Botón flotante, widget: string }
