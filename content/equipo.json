@@ -3,18 +3,27 @@
   "texto": "Una consultora joven, cercana y sin vueltas. Trabajamos como parte de tu equipo: entendemos tu negocio, te decimos lo que vemos y nos ocupamos de que las cosas pasen. Estamos en Córdoba y trabajamos con clientes de cualquier parte del mundo.",
   "personas": [
     {
-      "nombre": "Cofundadora",
-      "rol": "Rol a confirmar",
+      "nombre": "D.I. Abril Ayelén Gugger",
+      "rol": "Cofundadora",
+      "telefono": "+54 9 3513251004",
+      "email": "abrilgugger@gmail.com",
+      "ciudad": "Córdoba, Argentina",
       "foto": ""
     },
     {
-      "nombre": "Cofundadora",
-      "rol": "Rol a confirmar",
+      "nombre": "D.I. Candela Aylén Gugger",
+      "rol": "Cofundadora",
+      "telefono": "+54 9 3513252753",
+      "email": "caylengugger@gmail.com",
+      "ciudad": "Córdoba, Argentina",
       "foto": ""
     },
     {
-      "nombre": "Cofundadora",
-      "rol": "Rol a confirmar",
+      "nombre": "Mgtr. Agustín Cavallieri",
+      "rol": "Cofundador",
+      "telefono": "+54 9 3512101101",
+      "email": "acavallieri45@gmail.com",
+      "ciudad": "Córdoba, Argentina",
       "foto": ""
     }
   ],

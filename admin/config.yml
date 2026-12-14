@@ -75,6 +75,9 @@ collections:
             fields:
               - { name: nombre, label: Nombre, widget: string }
               - { name: rol, label: Rol, widget: string }
+              - { name: telefono, label: "Teléfono (opcional)", widget: string, required: false }
+              - { name: email, label: "Email (opcional)", widget: string, required: false }
+              - { name: ciudad, label: "Ciudad (opcional)", widget: string, required: false }
               - { name: foto, label: Foto, widget: image, required: false }
           - name: proceso
             label: Cómo trabajamos (pasos)

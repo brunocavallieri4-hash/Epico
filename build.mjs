@@ -93,7 +93,12 @@ const teamHtml = equipo.personas
     (p) => `
       <figure class="person reveal">
         ${p.foto ? `<img src="${esc(p.foto)}" alt="${esc(p.nombre)}, ${esc(p.rol)} en Épico" loading="lazy" width="400" height="500">` : `<div class="person__ph">${logo(56)}</div>`}
-        <figcaption><strong>${esc(p.nombre)}</strong><span>${esc(p.rol)}</span></figcaption>
+        <figcaption>
+          <strong>${esc(p.nombre)}</strong><span>${esc(p.rol)}</span>
+          ${p.telefono ? `<a href="https://wa.me/${esc(p.telefono.replace(/\D/g, ""))}" target="_blank" rel="noopener">${esc(p.telefono)}</a>` : ""}
+          ${p.email ? `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
+          ${p.ciudad ? `<span>${esc(p.ciudad)}</span>` : ""}
+        </figcaption>
       </figure>`
   )
   .join("");
@@ -289,7 +294,7 @@ ${pixel}
     <div class="wrap team__grid">
       <div>
         <p class="kicker">Nosotros</p>
-        <h2 class="h2">${esc(equipo.titulo)}&nbsp;<em>/</em></h2>
+        <h2 class="h2">${esc(equipo.titulo)}</h2>
         <p class="team__text">${esc(equipo.texto)}</p>
       </div>
       <div class="people">${teamHtml}</div>
