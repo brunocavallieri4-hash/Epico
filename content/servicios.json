@@ -81,7 +81,32 @@
       "aliado": {
         "nombre": "Vertiq Consulting",
         "url": "https://vertiqconsulting.com.ar",
-        "texto": "Lo trabajamos junto a Vertiq Consulting, especialistas en acompañamiento financiero y de gestión."
+        "titulo": "Los números de tu negocio, con",
+        "texto": "Para dirección comercial y finanzas trabajamos junto a Vertiq Consulting, consultora cordobesa de acompañamiento financiero y de gestión. Épico se ocupa de cómo te ven y cómo vendés; Vertiq, de que los números cierren. Un solo equipo, de punta a punta.",
+        "datos": [
+          {
+            "valor": "10",
+            "texto": "años de experiencia"
+          },
+          {
+            "valor": "+90",
+            "texto": "empresas acompañadas"
+          },
+          {
+            "valor": "1",
+            "texto": "socio a cargo de cada cliente"
+          }
+        ],
+        "servicios": [
+          "Flujo de caja",
+          "Rentabilidad",
+          "Financiamiento",
+          "Evaluación de inversiones",
+          "Valuación de empresas",
+          "Impuestos y estructura",
+          "Reportes de gestión mensual",
+          "Director financiero"
+        ]
       }
     }
   ]

@@ -62,7 +62,16 @@ collections:
                 fields:
                   - { name: nombre, label: Nombre, widget: string, required: false }
                   - { name: url, label: "Página web", widget: string, required: false }
-                  - { name: texto, label: Texto, widget: string, required: false }
+                  - { name: titulo, label: "Título (antes del nombre)", widget: string, required: false }
+                  - { name: texto, label: Texto, widget: text, required: false }
+                  - name: datos
+                    label: "Datos destacados"
+                    widget: list
+                    required: false
+                    fields:
+                      - { name: valor, label: "Número", widget: string }
+                      - { name: texto, label: Texto, widget: string }
+                  - { name: servicios, label: "Qué suma el aliado", widget: list, required: false }
               - name: servicios
                 label: Servicios
                 widget: list

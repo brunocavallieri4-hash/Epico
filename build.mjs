@@ -33,16 +33,13 @@ const waLabel = "Agendá una reunión por WhatsApp";
 const servicesHtml = grupos
   .map(
     (g, i) => `
-    <details class="group reveal" id="grupo-${esc(g.id)}" open>
-      <summary class="group__head">
-        <span class="group__num">/0${i + 1}</span>
-        <span class="group__titles">
-          <h3 class="group__title">${esc(g.nombre)}</h3>
-          <span class="group__lead">${esc(g.bajada)}</span>
-        </span>
-        <span class="group__count">${g.servicios.length}</span>
-        <span class="faq__plus" aria-hidden="true"></span>
-      </summary>
+    <article class="group reveal" id="grupo-${esc(g.id)}">
+      <header class="group__head">
+        <span class="group__num">0${i + 1}</span>
+        <h3 class="group__title">${esc(g.nombre)}</h3>
+        <p class="group__lead">${esc(g.bajada)}</p>
+        ${g.aliado && g.aliado.url ? `<a class="group__ally" href="#aliado-${slug(g.aliado.nombre)}">junto a ${esc(g.aliado.nombre)} <span aria-hidden="true">↓</span></a>` : ""}
+      </header>
       <ul class="svc-list">
         ${g.servicios
           .map(
@@ -56,12 +53,32 @@ const servicesHtml = grupos
           )
           .join("")}
       </ul>
-      ${g.aliado && g.aliado.url ? `<a class="partner" href="${esc(g.aliado.url)}" target="_blank" rel="noopener" data-partner="${esc(g.aliado.nombre)}">
-        <span class="partner__text">${esc(g.aliado.texto || "En alianza con " + g.aliado.nombre)}</span>
-        <span class="partner__cta">Conocé ${esc(g.aliado.nombre)} <span aria-hidden="true">↗</span></span>
-      </a>` : ""}
-    </details>`
+    </article>`
   )
+  .join("");
+
+const allyHtml = grupos
+  .filter((g) => g.aliado && g.aliado.url)
+  .map((g) => {
+    const a = g.aliado;
+    return `
+    <article class="ally reveal" id="aliado-${slug(a.nombre)}">
+      <div class="ally__main">
+        <p class="kicker">Alianza · ${esc(g.nombre)}</p>
+        <h3 class="ally__title">${esc(a.titulo || "En alianza con")} <em>${esc(a.nombre)}.</em></h3>
+        <p class="ally__text">${esc(a.texto || "")}</p>
+        ${(a.datos || []).length ? `<ul class="ally__stats">${a.datos.map((d) => `<li><strong>${esc(d.valor)}</strong><span>${esc(d.texto)}</span></li>`).join("")}</ul>` : ""}
+      </div>
+      <div class="ally__side">
+        <div class="ally__duo" aria-hidden="true"><span>Épico</span><i>×</i><span>${esc(a.nombre.split(" ")[0])}</span></div>
+        ${(a.servicios || []).length ? `<p class="ally__label">Qué suma ${esc(a.nombre.split(" ")[0])}</p><ul class="ally__list">${a.servicios.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+        <div class="ally__ctas">
+          ${wa("servicio", "Consultar por finanzas y gestión", { extra: { servicio: `${g.nombre.toLowerCase()} con ${a.nombre}` } })}
+          <a class="btn btn--ghost" href="${esc(a.url)}" target="_blank" rel="noopener" data-partner="${esc(a.nombre)}">Conocé ${esc(a.nombre)} <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </article>`;
+  })
   .join("");
 
 const casesHtml = casos
@@ -231,7 +248,6 @@ ${pixel}
     </nav>
     ${wa("nav", "Agendá una reunión", { cls: "btn btn--small btn--primary nav__cta" })}
   </div>
-  <span class="nav__progress" aria-hidden="true"></span>
 </header>
 
 <main id="main">
@@ -250,12 +266,11 @@ ${pixel}
   </section>
 
   <section class="value" data-section="propuesta">
-    <div class="wrap">
-      <p class="kicker">Propuesta</p>
-      <h2 class="statement">
-        <span class="statement__a">No somos un servicio suelto.</span>
-        <span class="statement__b"><span class="statement__rule" aria-hidden="true"></span><em>Somos tu equipo.</em></span>
-      </h2>
+    <div class="wrap value__grid">
+      <div>
+        <p class="kicker">Propuesta</p>
+        <h2 class="h2">No somos un servicio suelto. <em>Somos tu equipo.</em></h2>
+      </div>
       <div class="value__text reveal">
         <p>La mayoría de los negocios terminan coordinando a un diseñador, un community manager, alguien de anuncios y un contador que no hablan entre sí. En Épico resolvemos el problema completo: <strong>del posicionamiento a los números</strong>, con una sola estrategia y un solo interlocutor.</p>
         <ul class="value__pts">
@@ -268,31 +283,32 @@ ${pixel}
   </section>
 
   <section class="services" id="servicios" data-section="servicios">
-    <div class="wrap services__layout">
-      <aside class="services__aside">
+    <div class="wrap">
+      <div class="section-head">
         <p class="kicker">Servicios</p>
         <h2 class="h2">Todo lo que tu negocio necesita, <em>ordenado.</em></h2>
-        <p class="services__cta-text">¿No sabés por dónde empezar? <em>Lo vemos juntos.</em></p>
-        ${wa("servicios", waLabel)}
-      </aside>
+      </div>
       <div class="groups">${servicesHtml}</div>
+      ${allyHtml}
+      <div class="cta-band reveal">
+        <p>¿No sabés por dónde empezar? <em>Lo vemos juntos.</em></p>
+        ${wa("servicios", waLabel)}
+      </div>
     </div>
   </section>
 
-  <section class="cases panel" id="casos" data-section="casos">
+  <section class="cases" id="casos" data-section="casos">
     <div class="wrap">
-      <div class="section-head section-head--split">
-        <div>
-          <p class="kicker">Casos de éxito</p>
-          <h2 class="h2">Lo que ya <em>hicimos.</em></h2>
-        </div>
-        <div class="section-head__side">
-          <p>¿Querés ser el próximo caso? <em>Hablemos.</em></p>
-          ${wa("casos", waLabel)}
-        </div>
+      <div class="section-head">
+        <p class="kicker">Casos de éxito</p>
+        <h2 class="h2">Lo que ya <em>hicimos.</em></h2>
       </div>
       ${logosHtml}
-      <div class="cases__grid" tabindex="0" aria-label="Casos de éxito (deslizá para ver más)">${casesHtml}</div>
+      <div class="cases__grid">${casesHtml}</div>
+      <div class="cta-band cta-band--dark reveal">
+        <p>¿Querés ser el próximo caso? <em>Hablemos.</em></p>
+        ${wa("casos", waLabel)}
+      </div>
     </div>
   </section>
 
@@ -327,7 +343,7 @@ ${pixel}
     </div>
   </section>
 
-  <section class="closing panel panel--bottom" id="contacto" data-section="contacto">
+  <section class="closing" id="contacto" data-section="contacto">
     <div class="wrap closing__inner">
       <h2 class="closing__title">Hagamos algo <em>épico.</em></h2>
       <p class="closing__lead">Contanos en qué está tu negocio y coordinamos una reunión, presencial en Córdoba o por videollamada desde donde estés.</p>
@@ -347,7 +363,7 @@ ${pixel}
   </section>
 </main>
 
-<footer class="footer panel panel--foot">
+<footer class="footer">
   <div class="wrap footer__inner">
     <a href="#top" class="brand">${wordmark(30)}</a>
     <p>© ${new Date().getFullYear()} Épico Consultora · ${esc(site.direccion)}, ${esc(site.ciudad)}</p>

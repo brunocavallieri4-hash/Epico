@@ -111,11 +111,9 @@
   const hit = new Set();
   const float = document.querySelector(".wa-float");
   const closing = document.getElementById("contacto");
-  const progress = document.querySelector(".nav__progress");
   addEventListener("scroll", () => {
     const h = document.documentElement;
     const pct = ((h.scrollTop + innerHeight) / h.scrollHeight) * 100;
-    if (progress) progress.style.setProperty("--p", (h.scrollTop / Math.max(1, h.scrollHeight - innerHeight)).toFixed(4));
     marks.forEach((m) => { if (pct >= m - 1 && !hit.has(m)) { hit.add(m); track("scroll_depth", { percent: m }); } });
     // Oculta el flotante cuando el CTA de cierre ya está en pantalla
     if (float && closing) {
@@ -123,19 +121,4 @@
       float.classList.toggle("is-hidden", r.top < innerHeight * 0.6 && r.bottom > innerHeight * 0.4);
     }
   }, { passive: true });
-
-  /* Línea de "Somos tu equipo": se dibuja al entrar en pantalla */
-  const value = document.querySelector(".value");
-  if (value && "IntersectionObserver" in window) {
-    const vo = new IntersectionObserver((en) => en.forEach((e) => { if (e.isIntersecting) { value.classList.add("is-in"); vo.disconnect(); } }), { threshold: 0.35 });
-    vo.observe(value);
-  } else if (value) value.classList.add("is-in");
-
-  /* Servicios: en escritorio siempre abiertos; en celular, acordeón con el primero abierto */
-  const groups = [...document.querySelectorAll(".group")];
-  const desk = matchMedia("(min-width: 1000px)");
-  const setGroups = () => groups.forEach((g, i) => { g.open = desk.matches || i === 0; });
-  setGroups();
-  desk.addEventListener ? desk.addEventListener("change", setGroups) : desk.addListener(setGroups);
-  groups.forEach((g) => g.querySelector("summary").addEventListener("click", (e) => { if (desk.matches) e.preventDefault(); }));
 })();
