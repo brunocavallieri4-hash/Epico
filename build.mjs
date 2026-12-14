@@ -246,7 +246,7 @@ ${pixel}
         <h2 class="h2">No somos un servicio suelto. <em>Somos tu equipo.</em></h2>
       </div>
       <div class="value__text reveal">
-        <p>La mayoría de los negocios terminan coordinando a un diseñador, un community, alguien de anuncios y un contador que no hablan entre sí. En Épico resolvemos el problema completo: <strong>del posicionamiento a los números</strong>, con una sola estrategia y un solo interlocutor.</p>
+        <p>La mayoría de los negocios terminan coordinando a un diseñador, un community manager, alguien de anuncios y un contador que no hablan entre sí. En Épico resolvemos el problema completo: <strong>del posicionamiento a los números</strong>, con una sola estrategia y un solo interlocutor.</p>
         <ul class="value__pts">
           <li><span>11</span> áreas de servicio bajo un mismo techo</li>
           <li><span>1</span> equipo que conoce todo tu negocio</li>

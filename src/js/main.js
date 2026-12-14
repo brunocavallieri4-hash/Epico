@@ -41,7 +41,7 @@
     let t = msgs[origen] || msgs.hero || "Hola Épico";
     t = t.replace("{servicio}", el.dataset.servicio || "")
          .replace("{caso}", el.dataset.caso || "")
-         .replace("{seccion}", currentSection);
+         .replace("{seccion}", ({ faq: "preguntas frecuentes", proceso: "cómo trabajamos" })[currentSection] || currentSection);
     return t + refTag();
   };
 

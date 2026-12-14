@@ -2,8 +2,8 @@
   "preguntas": [
     { "pregunta": "¿Trabajan solo con empresas de Córdoba?", "respuesta": "No. Tenemos base en San Lorenzo 47, Córdoba, y trabajamos con clientes de cualquier parte del mundo por videollamada." },
     { "pregunta": "¿Tengo que contratar todos los servicios?", "respuesta": "No. Podés empezar por lo que más te urge. La ventaja es que, si después necesitás más, ya tenés un equipo que conoce tu negocio." },
-    { "pregunta": "¿Cuánto cuesta?", "respuesta": "Depende de qué necesites. Después de la primera reunión te armamos una propuesta a medida con alcance y valores claros." },
+    { "pregunta": "¿Cuánto cuesta?", "respuesta": "Depende de lo que necesites. Después de la primera reunión te armamos una propuesta a medida con alcance y valores claros." },
     { "pregunta": "¿Cómo es la primera reunión?", "respuesta": "Es una charla para conocer tu negocio y entender el problema. Nos escribís por WhatsApp y coordinamos día y horario." },
-    { "pregunta": "¿Mi negocio es chico, igual me sirve?", "respuesta": "Sí. Trabajamos con comercios y empresas de distintos tamaños y adaptamos el plan a tu etapa." }
+    { "pregunta": "Mi negocio es chico, ¿igual me sirve?", "respuesta": "Sí. Trabajamos con comercios y empresas de distintos tamaños y adaptamos el plan a tu etapa." }
   ]
 }
