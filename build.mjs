@@ -23,7 +23,9 @@ const wa = (origen, label, { extra = {}, cls = "btn btn--primary" } = {}) => {
 };
 const waIcon = `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>`;
 const logo = (size = 40) =>
-  `<svg class="logo" width="${size}" height="${size}" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14.5 11.5h11.5v3.4h-7.6v3.4h6.8v3.3h-6.8v3.6h7.8v3.4H14.5z" fill="currentColor"/></svg>`;
+  `<img class="logo" src="img/logo-e.png" width="${size}" height="${Math.round(size * 187 / 184)}" alt="" aria-hidden="true">`;
+const wordmark = (h = 36) =>
+  `<img class="wordmark" src="img/logo-epico.png" height="${h}" width="${Math.round(h * 613 / 221)}" alt="Épico Consultora Integral">`;
 
 const waLabel = "Agendá una reunión por WhatsApp";
 
@@ -129,6 +131,7 @@ const jsonld = {
   email: site.email,
   telephone: "+" + site.whatsapp,
   image: `${site.url}/img/og.png`,
+  logo: `${site.url}/img/icon-512.png`,
   address: {
     "@type": "PostalAddress",
     streetAddress: site.direccion,
@@ -189,8 +192,11 @@ const html = `<!DOCTYPE html>
 <meta property="og:description" content="${esc(site.descripcion)}">
 <meta property="og:url" content="${esc(site.url)}/">
 <meta property="og:image" content="${esc(site.url)}/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Instrument+Serif:ital@1&display=swap">
@@ -206,7 +212,7 @@ ${pixel}
 
 <header class="nav" id="top">
   <div class="wrap nav__inner">
-    <a href="#top" class="brand" aria-label="Épico, inicio">${logo(34)}<span>ÉPICO</span></a>
+    <a href="#top" class="brand" aria-label="Épico, inicio">${wordmark(38)}</a>
     <nav class="nav__links" aria-label="Principal">
       <a href="#servicios">Servicios</a>
       <a href="#casos">Casos</a>
@@ -332,7 +338,7 @@ ${pixel}
 
 <footer class="footer">
   <div class="wrap footer__inner">
-    <a href="#top" class="brand">${logo(28)}<span>ÉPICO</span></a>
+    <a href="#top" class="brand">${wordmark(30)}</a>
     <p>© ${new Date().getFullYear()} Épico Consultora · ${esc(site.direccion)}, ${esc(site.ciudad)}</p>
     <a href="${esc(site.instagram)}" target="_blank" rel="noopener">Instagram</a>
   </div>

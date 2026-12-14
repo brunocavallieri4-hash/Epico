@@ -48,7 +48,7 @@ Después, en `admin/config.yml`, completá `repo:` y `base_url:`. Quien edite ne
 - **URL / dominio** en `content/site.json`.
 - **Casos de éxito**: los 3 actuales son espacios reservados (`borrador: true`). Reemplazalos por casos reales con permiso del cliente.
 - **Equipo**: nombres, roles y fotos.
-- **Logo oficial**: el logo del sitio es una recreación provisoria (E en círculo). Reemplazalo en `build.mjs` (función `logo`), `src/img/favicon.svg` y `src/img/og.png`.
+- Logo: los PNG actuales salen de JPG chicos; si hay un SVG o un PNG grande, reemplazar `src/img/logo-epico.png` y `src/img/logo-e.png`.
 - Revisar los textos de servicios, proceso y FAQ (son borradores).
 - Política de privacidad y aviso de cookies si se activa la analítica.
 - Perfil de Empresa en Google y Google Search Console.

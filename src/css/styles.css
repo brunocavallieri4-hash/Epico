@@ -59,6 +59,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; text-trans
 /* Nav */
 .nav { position: sticky; top: 0; z-index: 50; background: rgba(13, 13, 13, 0.92); backdrop-filter: blur(10px); color: #fff; }
 .nav__inner { display: flex; align-items: center; gap: 24px; height: 66px; }
+.wordmark { display: block; width: auto; }
+.person .person__ph .logo { width: 30%; height: auto; aspect-ratio: auto; background: none; border-radius: 0; opacity: 0.3; object-fit: contain; }
+@media (min-width: 960px) { .nav .wordmark { height: 44px; } }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 900; letter-spacing: 0.1em; font-size: 18px; }
 .nav__links { display: none; gap: 26px; margin-left: auto; font-size: 15px; }
 .nav__links a { text-decoration: none; opacity: 0.8; }
