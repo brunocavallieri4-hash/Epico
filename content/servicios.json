@@ -5,9 +5,18 @@
       "nombre": "Marca y diseño",
       "bajada": "Cómo te ven antes de que hables.",
       "servicios": [
-        { "nombre": "Branding", "descripcion": "Definimos qué es tu marca, a quién le habla y cómo se ve: nombre, identidad, tono y manual de uso." },
-        { "nombre": "Diseño gráfico", "descripcion": "Piezas para redes, presentaciones, packaging y papelería con una línea visual coherente." },
-        { "nombre": "Cartelería", "descripcion": "Señalética, vidrieras y carteles para que tu local se note desde la vereda." }
+        {
+          "nombre": "Branding",
+          "descripcion": "Definimos qué es tu marca, a quién le habla y cómo se ve: nombre, identidad, tono y manual de uso."
+        },
+        {
+          "nombre": "Diseño gráfico",
+          "descripcion": "Piezas para redes, presentaciones, packaging y papelería con una línea visual coherente."
+        },
+        {
+          "nombre": "Cartelería",
+          "descripcion": "Señalética, vidrieras y carteles para que tu local se note desde la vereda."
+        }
       ]
     },
     {
@@ -15,8 +24,14 @@
       "nombre": "Comunicación y contenido",
       "bajada": "Lo que decís y dónde lo decís.",
       "servicios": [
-        { "nombre": "Community management", "descripcion": "Planificamos, producimos y publicamos tu contenido, y respondemos a tu comunidad." },
-        { "nombre": "Eventos", "descripcion": "Lanzamientos, activaciones y eventos de marca, desde la idea hasta el día D." }
+        {
+          "nombre": "Community management",
+          "descripcion": "Planificamos, producimos y publicamos tu contenido, y respondemos a tu comunidad."
+        },
+        {
+          "nombre": "Eventos",
+          "descripcion": "Lanzamientos, activaciones y eventos de marca, desde la idea hasta el día D."
+        }
       ]
     },
     {
@@ -24,8 +39,14 @@
       "nombre": "Publicidad y performance",
       "bajada": "Llegar a quien te va a comprar.",
       "servicios": [
-        { "nombre": "Estrategia publicitaria", "descripcion": "Qué decir, a quién, en qué canal y con cuánto presupuesto, con objetivos medibles." },
-        { "nombre": "Meta Ads / Google Ads", "descripcion": "Campañas en Instagram, Facebook y Google optimizadas por resultados, con reportes claros." }
+        {
+          "nombre": "Estrategia publicitaria",
+          "descripcion": "Qué decir, a quién, en qué canal y con cuánto presupuesto, con objetivos medibles."
+        },
+        {
+          "nombre": "Meta Ads / Google Ads",
+          "descripcion": "Campañas en Instagram, Facebook y Google optimizadas por resultados, con reportes claros."
+        }
       ]
     },
     {
@@ -33,8 +54,14 @@
       "nombre": "Digital",
       "bajada": "Tu negocio abierto las 24 horas.",
       "servicios": [
-        { "nombre": "Creación web", "descripcion": "Sitios rápidos, claros y pensados para que te encuentren en Google y te contacten." },
-        { "nombre": "E-commerce", "descripcion": "Tiendas online listas para vender: catálogo, pagos, envíos y medición." }
+        {
+          "nombre": "Creación web",
+          "descripcion": "Sitios rápidos, claros y pensados para que te encuentren en Google y te contacten."
+        },
+        {
+          "nombre": "E-commerce",
+          "descripcion": "Tiendas online listas para vender: catálogo, pagos, envíos y medición."
+        }
       ]
     },
     {
@@ -42,9 +69,20 @@
       "nombre": "Negocio",
       "bajada": "Que todo lo anterior se convierta en resultados.",
       "servicios": [
-        { "nombre": "Dirección comercial", "descripcion": "Ordenamos tu proceso de ventas, tu equipo y tus metas para vender más y mejor." },
-        { "nombre": "Finanzas", "descripcion": "Costos, precios, márgenes y flujo de caja para decidir con números y no a ojo." }
-      ]
+        {
+          "nombre": "Dirección comercial",
+          "descripcion": "Ordenamos tu proceso de ventas, tu equipo y tus metas para vender más y mejor."
+        },
+        {
+          "nombre": "Finanzas",
+          "descripcion": "Costos, precios, márgenes y flujo de caja para decidir con números y no a ojo."
+        }
+      ],
+      "aliado": {
+        "nombre": "Vertiq Consulting",
+        "url": "https://vertiqconsulting.com.ar",
+        "texto": "Lo trabajamos junto a Vertiq Consulting, especialistas en acompañamiento financiero y de gestión."
+      }
     }
   ]
 }

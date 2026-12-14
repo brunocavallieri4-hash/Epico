@@ -56,6 +56,10 @@ const servicesHtml = grupos
           )
           .join("")}
       </ul>
+      ${g.aliado && g.aliado.url ? `<a class="partner" href="${esc(g.aliado.url)}" target="_blank" rel="noopener" data-partner="${esc(g.aliado.nombre)}">
+        <span class="partner__text">${esc(g.aliado.texto || "En alianza con " + g.aliado.nombre)}</span>
+        <span class="partner__cta">Conocé ${esc(g.aliado.nombre)} <span aria-hidden="true">↗</span></span>
+      </a>` : ""}
     </details>`
   )
   .join("");

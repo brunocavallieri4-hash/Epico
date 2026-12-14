@@ -54,6 +54,15 @@ collections:
               - { name: id, label: "ID (sin espacios)", widget: string }
               - { name: nombre, label: Nombre del grupo, widget: string }
               - { name: bajada, label: Bajada, widget: string }
+              - name: aliado
+                label: "Aliado (opcional, ej. Vertiq en Negocio)"
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - { name: nombre, label: Nombre, widget: string, required: false }
+                  - { name: url, label: "Página web", widget: string, required: false }
+                  - { name: texto, label: Texto, widget: string, required: false }
               - name: servicios
                 label: Servicios
                 widget: list

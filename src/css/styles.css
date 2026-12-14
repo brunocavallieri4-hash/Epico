@@ -175,6 +175,11 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; text-trans
 .svc__name { font-size: 17px; font-weight: 800; }
 .svc__name::before { content: "/ "; color: var(--wa-dark); }
 .svc__desc { color: var(--muted); font-size: 15px; }
+.partner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin: 0 0 22px; padding: 16px 20px; border-radius: 16px; background: var(--ink); color: #fff; text-decoration: none; transition: transform 0.25s; }
+.partner:hover { transform: translateY(-2px); }
+.partner__text { font-size: 15px; color: rgba(255, 255, 255, 0.8); max-width: 46ch; }
+.partner__cta { font-weight: 800; font-size: 15px; white-space: nowrap; color: #4fd683; }
+@media (min-width: 700px) { .partner { margin-left: 54px; } }
 @media (min-width: 700px) { .svc-list { grid-template-columns: 1fr 1fr; padding-left: 54px; } }
 @media (min-width: 1000px) {
   .services__layout { grid-template-columns: 0.85fr 1.4fr; gap: 72px; align-items: start; }
