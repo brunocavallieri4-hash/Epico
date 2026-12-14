@@ -44,7 +44,7 @@ Después, en `admin/config.yml`, completá `repo:` y `base_url:`. Quien edite ne
 - Accesibilidad: enlace para saltar al contenido, foco visible, áreas táctiles de 44 px o más, `prefers-reduced-motion`.
 
 ## Pendientes para completar (marcados en el contenido)
-- **WhatsApp y email reales** en `content/site.json` (hoy: `5493510000000` y `hola@epico.example.com`).
+- WhatsApp y email generales: los de Agustín Cavallieri (`content/site.json`).
 - **URL / dominio** en `content/site.json`.
 - **Casos de éxito**: los 3 actuales son espacios reservados (`borrador: true`). Reemplazalos por casos reales con permiso del cliente.
 - **Equipo**: nombres, roles y fotos.
