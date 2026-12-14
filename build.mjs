@@ -57,6 +57,14 @@ const servicesHtml = grupos
   )
   .join("");
 
+const allies = grupos.filter((g) => g.aliado && g.aliado.url).map((g) => g.aliado);
+const duo = (a, cls = "") =>
+  `<div class="duo ${cls}">${wordmark(64)}<i aria-hidden="true">×</i>${
+    a.logo
+      ? `<img class="duo__ally" src="${esc(a.logo)}" alt="${esc(a.nombre)}" height="64">`
+      : `<span class="duo__ally duo__ally--text"><b>${esc(a.nombre.split(" ")[0])}</b><small>${esc(a.nombre.split(" ").slice(1).join(" "))}</small></span>`
+  }</div>`;
+
 const allyHtml = grupos
   .filter((g) => g.aliado && g.aliado.url)
   .map((g) => {
@@ -70,7 +78,7 @@ const allyHtml = grupos
         ${(a.datos || []).length ? `<ul class="ally__stats">${a.datos.map((d) => `<li><strong>${esc(d.valor)}</strong><span>${esc(d.texto)}</span></li>`).join("")}</ul>` : ""}
       </div>
       <div class="ally__side">
-        <div class="ally__duo" aria-hidden="true"><span>Épico</span><i>×</i><span>${esc(a.nombre.split(" ")[0])}</span></div>
+        ${duo(a, "duo--panel")}
         ${(a.servicios || []).length ? `<p class="ally__label">Qué suma ${esc(a.nombre.split(" ")[0])}</p><ul class="ally__list">${a.servicios.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
         <div class="ally__ctas">
           ${wa("servicio", "Consultar por finanzas y gestión", { extra: { servicio: `${g.nombre.toLowerCase()} con ${a.nombre}` } })}
@@ -363,6 +371,13 @@ ${pixel}
   </section>
 </main>
 
+${allies.map((a) => `
+<section class="ally-end" aria-label="Alianza">
+  <div class="wrap ally-end__inner">
+    <p class="kicker">En alianza</p>
+    <a href="${esc(a.url)}" target="_blank" rel="noopener" data-partner="${esc(a.nombre)}" aria-label="Épico en alianza con ${esc(a.nombre)}">${duo(a, "duo--end")}</a>
+  </div>
+</section>`).join("")}
 <footer class="footer">
   <div class="wrap footer__inner">
     <a href="#top" class="brand">${wordmark(30)}</a>

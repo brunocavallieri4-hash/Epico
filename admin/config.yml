@@ -62,6 +62,7 @@ collections:
                 fields:
                   - { name: nombre, label: Nombre, widget: string, required: false }
                   - { name: url, label: "Página web", widget: string, required: false }
+                  - { name: logo, label: "Logo del aliado (blanco, fondo transparente)", widget: image, required: false }
                   - { name: titulo, label: "Título (antes del nombre)", widget: string, required: false }
                   - { name: texto, label: Texto, widget: text, required: false }
                   - name: datos

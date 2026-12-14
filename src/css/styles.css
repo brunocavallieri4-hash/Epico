@@ -140,8 +140,29 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; text-trans
 .ally__stats strong { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(36px, 4.5vw, 52px); line-height: 1; }
 .ally__stats span { font-size: 13px; color: rgba(255, 255, 255, 0.6); line-height: 1.3; }
 .ally__side { position: relative; display: grid; gap: 14px; align-content: start; }
-.ally__duo { display: flex; align-items: center; gap: 14px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.08em; font-size: 15px; padding: 14px 18px; border: 1.5px solid var(--line-dark); border-radius: var(--r); justify-self: start; }
-.ally__duo i { font-family: var(--serif); font-weight: 400; font-size: 22px; color: #4fd683; }
+/* Logos juntos Épico × Vertiq */
+.duo { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 28px); color: #fff; }
+.duo .wordmark { height: clamp(48px, 6vw, 72px); width: auto; }
+.duo i { font-family: var(--serif); font-style: normal; font-size: clamp(30px, 4vw, 48px); line-height: 1; color: #4fd683; }
+.duo__ally { height: clamp(48px, 6vw, 72px); width: auto; }
+.duo__ally--text { height: auto; display: grid; line-height: 1; }
+.duo__ally--text b { font-weight: 900; font-size: clamp(34px, 4.6vw, 56px); letter-spacing: 0.04em; text-transform: uppercase; }
+.duo__ally--text small { font-size: clamp(10px, 1.1vw, 13px); font-weight: 600; letter-spacing: 0.32em; text-transform: uppercase; margin-top: 6px; opacity: 0.8; }
+.duo--panel { padding: 0 0 22px; border-bottom: 1px solid var(--line-dark); }
+.ally-end { background: var(--ink); color: #fff; border-top: 1px solid var(--line-dark); }
+.ally-end__inner { padding-top: clamp(36px, 5vw, 56px); padding-bottom: clamp(36px, 5vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; }
+.ally-end .kicker { color: rgba(255, 255, 255, 0.55); margin: 0; }
+.ally-end a { text-decoration: none; transition: opacity 0.2s; }
+.ally-end a:hover { opacity: 0.8; }
+.duo { gap: clamp(10px, 2vw, 24px); }
+.duo--panel .wordmark, .duo--panel .duo__ally { height: clamp(40px, 11vw, 60px); }
+.duo--panel .duo__ally--text { height: auto; }
+.duo--panel .duo__ally--text b { font-size: clamp(28px, 7.6vw, 46px); }
+.duo--panel i { font-size: clamp(24px, 6vw, 38px); }
+@media (min-width: 960px) { .duo--panel .wordmark, .duo--panel .duo__ally { height: clamp(44px, 4.2vw, 60px); } .duo--panel .duo__ally--text b { font-size: clamp(30px, 3.2vw, 46px); } }
+.duo--end .wordmark, .duo--end .duo__ally { height: clamp(44px, 12vw, 88px); }
+.duo--end .duo__ally--text { height: auto; }
+.duo--end .duo__ally--text b { font-size: clamp(30px, 8.6vw, 68px); }
 .ally__label { margin-top: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.55); }
 .ally__list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .ally__list li { padding: 7px 14px; border-radius: var(--r); background: rgba(255, 255, 255, 0.08); font-size: 14px; font-weight: 600; }
