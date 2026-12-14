@@ -366,7 +366,6 @@ ${pixel}
   <section class="band dark frase" data-section="frase">
     <div class="in">
       <div class="cita">
-        <svg class="arcos" viewBox="0 0 900 220" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M60 210 A 420 200 0 0 1 60 10"/><path pathLength="1" d="M840 10 A 420 200 0 0 1 840 210"/></svg>
         <p>${esc(equipo.frase)}</p>
       </div>
       <div class="tono">${tonoHtml}</div>
