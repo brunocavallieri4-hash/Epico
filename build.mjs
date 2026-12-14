@@ -201,8 +201,6 @@ const jsonld = {
     "@type": "OfferCatalog",
     name: "Servicios de ÉPICO",
     itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: e0.titulo, description: e0.texto } },
-      ...(serv.niveles || []).map((n) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: `${n.etiqueta}: ${n.titulo}`, description: `${n.suma ? n.suma + " " : ""}${n.texto}` } })),
       ...grupos.flatMap((g) => g.servicios.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.nombre, description: s.descripcion } }))),
     ],
   },
@@ -337,24 +335,6 @@ ${pixel}
       <h2>${esc(equipo.metodo.titulo)}</h2>
       <div class="met">${metHtml}</div>
       <p class="loop"><b>Y vuelve a empezar.</b> ${esc(equipo.metodo.cierre)}</p>
-    </div>
-  </section>
-
-  <section class="band" id="niveles" data-section="niveles">
-    <div class="in">
-      <p class="kick">${esc(serv.nivelesKick || "Cómo empezamos")}</p>
-      <h2>${esc(serv.titulo)}</h2>
-      <div class="serv">
-        <article class="card entrada">
-          <span class="tag">${esc(e0.etiqueta)}</span>
-          <h3>${esc(e0.titulo)}</h3>
-          <p>${esc(e0.texto)}</p>
-          <p>${esc(e0.nota)}</p>
-          ${wa("diagnostico", e0.boton)}
-        </article>
-        ${nivelesHtml}
-      </div>
-      <p class="oro">${esc(serv.regla)}</p>
     </div>
   </section>
 
