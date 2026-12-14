@@ -2,13 +2,38 @@
   "titulo": "Somos Épico",
   "texto": "Una consultora joven, cercana y sin vueltas. Trabajamos como parte de tu equipo: entendemos tu negocio, te decimos lo que vemos y nos ocupamos de que las cosas pasen. Estamos en Córdoba y trabajamos con clientes de cualquier parte del mundo.",
   "personas": [
-    { "nombre": "Cofundadora", "rol": "Rol a confirmar", "foto": "" },
-    { "nombre": "Cofundadora", "rol": "Rol a confirmar", "foto": "" }
+    {
+      "nombre": "Cofundadora",
+      "rol": "Rol a confirmar",
+      "foto": ""
+    },
+    {
+      "nombre": "Cofundadora",
+      "rol": "Rol a confirmar",
+      "foto": ""
+    },
+    {
+      "nombre": "Cofundadora",
+      "rol": "Rol a confirmar",
+      "foto": ""
+    }
   ],
   "proceso": [
-    { "titulo": "Nos escribís", "texto": "Por WhatsApp, con lo que tengas en mente. Te respondemos para coordinar día y horario." },
-    { "titulo": "Reunión de diagnóstico", "texto": "Escuchamos tu negocio: qué vendés, a quién, qué funciona y qué no." },
-    { "titulo": "Propuesta a medida", "texto": "Te mostramos qué haríamos, en qué orden y con qué objetivos." },
-    { "titulo": "Manos a la obra", "texto": "Arrancamos con un solo equipo coordinando todas las áreas." }
+    {
+      "titulo": "Nos escribís",
+      "texto": "Por WhatsApp, con lo que tengas en mente. Te respondemos para coordinar día y horario."
+    },
+    {
+      "titulo": "Reunión de diagnóstico",
+      "texto": "Escuchamos tu negocio: qué vendés, a quién, qué funciona y qué no."
+    },
+    {
+      "titulo": "Propuesta a medida",
+      "texto": "Te mostramos qué haríamos, en qué orden y con qué objetivos."
+    },
+    {
+      "titulo": "Manos a la obra",
+      "texto": "Arrancamos con un solo equipo coordinando todas las áreas."
+    }
   ]
 }

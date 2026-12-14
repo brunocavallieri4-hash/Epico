@@ -173,7 +173,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; text-trans
 .team { padding: clamp(72px, 10vw, 130px) 0; background: var(--paper-2); }
 .team__grid { display: grid; gap: 40px; }
 .team__text { margin-top: 22px; font-size: 18px; max-width: 520px; }
-.people { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+@media (min-width: 560px) { .people { gap: 16px; } }
+@media (max-width: 559px) { .person figcaption { font-size: 14px; } .person figcaption span { font-size: 12px; } }
 .person { margin: 0; }
 .person img, .person__ph { aspect-ratio: 4 / 5; width: 100%; object-fit: cover; border-radius: 18px; background: var(--ink); }
 .person__ph { display: grid; place-items: center; color: rgba(255, 255, 255, 0.25); }
