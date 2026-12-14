@@ -46,7 +46,6 @@ const servicesHtml = grupos
             <h4 class="svc__name">${esc(s.nombre)}</h4>
             <p class="svc__desc">${esc(s.descripcion)}</p>
           </div>
-          ${wa("servicio", "Consultar por este servicio", { extra: { servicio: s.nombre }, cls: "link-wa" })}
         </li>`
           )
           .join("")}

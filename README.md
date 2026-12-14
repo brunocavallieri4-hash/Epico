@@ -32,7 +32,7 @@ Después, en `admin/config.yml`, completá `repo:` y `base_url:`. Quien edite ne
 
 ## Qué incluye (según el PRD)
 - Hero con CTA "Agendá una reunión por WhatsApp" visible sin scrollear, repetido después de servicios, en casos y al cierre.
-- 11 servicios en 5 grupos, cada uno con "Consultar por este servicio" y mensaje precargado.
+- 11 servicios en 5 grupos, con un CTA general a WhatsApp al final de la sección.
 - Casos de éxito con plantilla fija (cliente, imagen, desafío, qué hicimos, resultado, servicios, testimonio) y franja de logos (se muestra cuando haya logos cargados).
 - Cómo trabajamos, Nosotros, FAQ y contacto con mapa, email e Instagram.
 - Botón flotante de WhatsApp: el mensaje incluye la sección visible y se oculta cuando aparece el CTA de cierre.
