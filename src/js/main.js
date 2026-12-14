@@ -99,7 +99,7 @@
   /* ---------- Aparición al hacer scroll (solo lo que está fuera de pantalla al cargar) ---------- */
   if (hasIO && !reduce) {
     const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
-    const sel = ".band:not(.hero) .kick,.band:not(.hero) h2,.band:not(.hero) .lead,.top>p,.split>div,.socios,.mir,.juntos,.et,.loop,.card,.oro,.areas-head,.area,.ally,.case,.rubros,.tono>div,.faq__item,.cierre .side";
+    const sel = ".band:not(.hero) .kick,.band:not(.hero) h2,.band:not(.hero) .lead,.top>p,.split>div,.socios,.mir,.juntos,.et,.loop,.card,.oro,.group,.ally,.cta-band,.case,.rubros,.tono>div,.faq__item,.cierre .side";
     const vh = innerHeight;
     for (const el of document.querySelectorAll(sel)) {
       if (el.getBoundingClientRect().top < vh) continue;

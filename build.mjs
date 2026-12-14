@@ -96,12 +96,17 @@ const nivelesHtml = (serv.niveles || [])
 const areasHtml = grupos
   .map(
     (g, i) => `
-    <details class="area" id="area-${esc(g.id)}" open>
-      <summary><span class="area__n">0${i + 1}</span><span class="area__t">${esc(g.nombre)}</span><span class="mas" aria-hidden="true"></span></summary>
-      <p class="area__lead">${esc(g.bajada)}</p>
-      <ul>${g.servicios.map((s) => `<li id="servicio-${slug(s.nombre)}"><h4>${esc(s.nombre)}</h4><p>${esc(s.descripcion)}</p></li>`).join("")}</ul>
-      ${g.aliado && g.aliado.url ? `<a class="area__ally" href="#aliado-${slug(g.aliado.nombre)}">+ junto a ${esc(g.aliado.nombre)} ↓</a>` : ""}
-    </details>`
+    <article class="group" id="grupo-${esc(g.id)}">
+      <header class="group__head">
+        <span class="group__num">0${i + 1}</span>
+        <h3 class="group__title">${esc(g.nombre)}</h3>
+        <p class="group__lead">${esc(g.bajada)}</p>
+        ${g.aliado && g.aliado.url ? `<a class="group__ally" href="#aliado-${slug(g.aliado.nombre)}">junto a ${esc(g.aliado.nombre)} <span aria-hidden="true">↓</span></a>` : ""}
+      </header>
+      <ul class="svc-list">${g.servicios.map((x) => `
+        <li class="svc" id="servicio-${slug(x.nombre)}"><h4 class="svc__name">${esc(x.nombre)}</h4><p class="svc__desc">${esc(x.descripcion)}</p></li>`).join("")}
+      </ul>
+    </article>`
   )
   .join("");
 
@@ -115,7 +120,7 @@ const duo = (a, cls = "") =>
 const allyHtml = allies
   .map(
     (a) => `
-  <article class="ally rv" id="aliado-${slug(a.nombre)}">
+  <article class="ally" id="aliado-${slug(a.nombre)}">
     <div class="ally__main">
       <p class="kick">Alianza</p>
       <h3 class="ally__title">${esc(a.titulo || "En alianza con")} <em>${esc(a.nombre)}.</em></h3>
@@ -272,12 +277,11 @@ ${pixel}
 <main id="main">
   <header class="band dark hero" id="inicio" data-section="inicio">
     <img class="bg" src="img/socios-equipo.jpg" alt="Los tres socios de ÉPICO, de brazos cruzados frente a una pared de chapa oscura" width="1000" height="1250" fetchpriority="high">
-    <div class="orb" aria-hidden="true"><svg viewBox="0 0 200 200"><path pathLength="1" d="M30 100a70 70 0 0 1 140 0"/><path pathLength="1" d="M170 100a70 70 0 0 1-140 0"/></svg></div>
     <div class="in">
       <div class="txt">
         <p class="kick">${esc(site.hero.etiqueta)}</p>
         <h1>${esc(site.hero.titulo)}</h1>
-        <p class="lead">${esc(site.hero.bajada)} <strong>${esc(site.hero.destacado)}</strong> ${esc(site.hero.cierre)}</p>
+        <p class="lead">${site.hero.bajada ? esc(site.hero.bajada) + " " : ""}<strong>${esc(site.hero.destacado)}</strong> ${esc(site.hero.cierre)}</p>
         <div class="ctas">
           ${wa("hero", CTA)}
           <a class="btn ghost" href="#metodo">Cómo trabajamos</a>
@@ -336,9 +340,9 @@ ${pixel}
     </div>
   </section>
 
-  <section class="band" id="servicios" data-section="servicios">
+  <section class="band" id="niveles" data-section="niveles">
     <div class="in">
-      <p class="kick">Servicios</p>
+      <p class="kick">${esc(serv.nivelesKick || "Cómo empezamos")}</p>
       <h2>${esc(serv.titulo)}</h2>
       <div class="serv">
         <article class="card entrada">
@@ -351,12 +355,19 @@ ${pixel}
         ${nivelesHtml}
       </div>
       <p class="oro">${esc(serv.regla)}</p>
+    </div>
+  </section>
 
-      <div class="areas-head">
-        <h3>${esc(serv.areasTitulo)}</h3>
-      </div>
-      <div class="areas">${areasHtml}</div>
+  <section class="band servicios" id="servicios" data-section="servicios">
+    <div class="in">
+      <p class="kick">Servicios</p>
+      <h2>${esc(serv.serviciosTitulo || "Todo lo que tu negocio necesita,")} <em>${esc(serv.serviciosAcento || "ordenado.")}</em></h2>
+      <div class="groups">${areasHtml}</div>
       ${allyHtml}
+      <div class="cta-band">
+        <p>¿No sabés por dónde empezar? <em>Lo vemos juntos.</em></p>
+        ${wa("servicios", CTA)}
+      </div>
     </div>
   </section>
 
@@ -423,7 +434,7 @@ ${allies
       <ul class="datos">
         <li><span>Dirección</span><a href="${mapLink}" target="_blank" rel="noopener">${esc(site.direccion)}, ${esc(site.ciudad)}</a></li>
         <li><span>Email</span><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></li>
-        <li><span>WhatsApp</span>${wa("footer", "+" + site.whatsapp.replace(/^(\d{2})(\d)(\d{3})(\d+)$/, "$1 $2 $3 $4"), { cls: "txt" })}</li>
+        <li><span>WhatsApp</span>${wa("footer", site.whatsappTexto || "+" + site.whatsapp, { cls: "txt" })}</li>
       </ul>
       <p class="mundo">Trabajamos con clientes de cualquier parte del mundo.</p>
     </div>

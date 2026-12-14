@@ -3,7 +3,7 @@
   "url": "https://epicoconsultora.com.ar",
   "titulo": "ÉPICO · Cada negocio tiene su épica · Consultora de marketing integral en Córdoba",
   "descripcion": "Cada negocio tiene su épica. Estrategia comercial, financiera y de comunicación, en un solo equipo. Consultora de marketing integral en Córdoba, Argentina.",
-  "whatsapp": "5493512101101",
+  "whatsapp": "5493513251004",
   "email": "epicocreacion@gmail.com",
   "instagram": "https://www.instagram.com/epico.consultora/",
   "direccion": "San Lorenzo 47",
@@ -18,7 +18,7 @@
   "hero": {
     "etiqueta": "Consultora de marketing integral",
     "titulo": "Cada negocio tiene su épica.",
-    "bajada": "No manejamos tus redes.",
+    "bajada": "",
     "destacado": "Te acompañamos a hacer crecer tu negocio.",
     "cierre": "Estrategia comercial, financiera y de comunicación, en un solo equipo."
   },
@@ -32,7 +32,8 @@
     "caso": "Hola ÉPICO, vi el caso de {caso} y quiero algo así para mi negocio.",
     "casos": "Hola ÉPICO, vi sus casos y quiero pedir una consultoría.",
     "cierre": "Hola ÉPICO, quiero pedir una consultoría para mi negocio.",
-    "flotante": "Hola ÉPICO, les escribo desde la sección {seccion} de su web."
+    "flotante": "Hola ÉPICO, les escribo desde la sección {seccion} de su web.",
+    "servicios": "Hola ÉPICO, vi sus servicios y quiero pedir una consultoría."
   },
   "cinta": [
     "Cada negocio tiene su épica",
@@ -41,5 +42,6 @@
     "Financiera",
     "Publicitaria",
     "Sentémonos a mirar tus números"
-  ]
+  ],
+  "whatsappTexto": "+54 9 3513 25-1004"
 }

@@ -1,7 +1,7 @@
 {
   "nosotros": {
     "titulo": "Mirada de negocio y ejecución, en la misma mesa.",
-    "texto": "Somos tres socios con tres miradas: comercial, financiera y publicitaria. Miramos el negocio entero, no solo el feed. Asesoramos, ejecutamos y acompañamos tus decisiones.",
+    "texto": "Somos tres socios con tres miradas: comercial, publicitaria y de diseño, y para los números trabajamos junto a un equipo financiero aliado. Miramos el negocio entero, no solo el feed. Asesoramos, ejecutamos y acompañamos tus decisiones.",
     "comparacion": [
       {
         "titulo": "Las agencias",
@@ -18,8 +18,18 @@
     ]
   },
   "titulo": "Tres socios, tres miradas sobre el mismo negocio.",
-  "texto": "Comercial, financiera y publicitaria, sentadas en la misma mesa con vos. Conocé quién está detrás de cada una.",
+  "texto": "Comercial, publicitaria y de diseño, sentadas en la misma mesa con vos. Conocé quién está detrás de cada una.",
   "personas": [
+    {
+      "nombre": "Mgtr. Agustín Cavallieri",
+      "corto": "Agustín",
+      "rol": "Socio · Área comercial",
+      "area": "com",
+      "descripcion": "Cómo vender más y mejor: precios, canales, propuestas, equipo de ventas y atención al cliente.",
+      "telefono": "+54 9 3512101101",
+      "email": "acavallieri45@gmail.com",
+      "foto": "img/socios/agustin.jpg"
+    },
     {
       "nombre": "D.I. Candela Aylén Gugger",
       "corto": "Candela",
@@ -31,21 +41,11 @@
       "foto": "img/socios/candela.jpg"
     },
     {
-      "nombre": "Mgtr. Agustín Cavallieri",
-      "corto": "Agustín",
-      "rol": "Socio · Área financiera",
-      "area": "fin",
-      "descripcion": "Que los números cierren: costos, márgenes, rentabilidad y una inversión en marketing que se recupera.",
-      "telefono": "+54 9 3512101101",
-      "email": "acavallieri45@gmail.com",
-      "foto": "img/socios/agustin.jpg"
-    },
-    {
       "nombre": "D.I. Abril Ayelén Gugger",
       "corto": "Abril",
-      "rol": "Socia · Área comercial",
-      "area": "com",
-      "descripcion": "Cómo vender más y mejor: precios, canales, propuestas, equipo de ventas y atención al cliente.",
+      "rol": "Socia · Área de diseño",
+      "area": "dis",
+      "descripcion": "Cómo se ve tu negocio: identidad, diseño gráfico, piezas, cartelería y todo lo visual de tu marca.",
       "telefono": "+54 9 3513251004",
       "email": "abrilgugger@gmail.com",
       "foto": "img/socios/abril.jpg"

@@ -81,8 +81,8 @@
       "aliado": {
         "nombre": "Vertiq Consulting",
         "url": "https://vertiqconsulting.com.ar",
-        "titulo": "Cuando los números piden más, sumamos a",
-        "texto": "Para valuaciones, financiamiento, impuestos o una dirección financiera dedicada, trabajamos junto a Vertiq Consulting, consultora cordobesa de acompañamiento financiero y de gestión. Vos seguís hablando con ÉPICO; detrás, se suma un equipo más.",
+        "titulo": "Los números de tu negocio, con",
+        "texto": "Para la mirada financiera trabajamos junto a Vertiq Consulting, consultora cordobesa de acompañamiento financiero y de gestión: costos, márgenes, rentabilidad y una inversión en marketing que se recupera. Vos seguís hablando con ÉPICO; detrás, se suma un equipo más.",
         "datos": [
           {
             "valor": "10",
@@ -139,5 +139,8 @@
     }
   ],
   "regla": "Nadie entra a ÉPICO “solo por redes”: hasta el primer nivel incluye asesoría. Medimos en ventas, clientes y margen. Los likes son un medio, no el objetivo.",
-  "areasTitulo": "Lo que hacemos dentro de cada nivel"
+  "areasTitulo": "Lo que hacemos dentro de cada nivel",
+  "serviciosTitulo": "Todo lo que tu negocio necesita,",
+  "serviciosAcento": "ordenado.",
+  "nivelesKick": "Cómo empezamos"
 }

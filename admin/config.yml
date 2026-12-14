@@ -23,6 +23,7 @@ collections:
           - { name: titulo, label: "Título para Google", widget: string }
           - { name: descripcion, label: "Descripción para Google", widget: text }
           - { name: whatsapp, label: "WhatsApp general (solo números, con código de país)", widget: string }
+          - { name: whatsappTexto, label: "WhatsApp general (cómo se muestra, ej. +54 9 3513 25-1004)", widget: string, required: false }
           - { name: email, label: Email, widget: string }
           - { name: instagram, label: "Instagram (URL)", widget: string }
           - { name: direccion, label: Dirección, widget: string }
@@ -86,7 +87,7 @@ collections:
               - { name: nombre, label: "Nombre completo (con título)", widget: string }
               - { name: corto, label: "Nombre corto (en la foto)", widget: string }
               - { name: rol, label: Rol, widget: string }
-              - { name: area, label: "Mirada", widget: select, options: [{ label: Comercial, value: com }, { label: Financiera, value: fin }, { label: Publicitaria, value: pub }], required: false }
+              - { name: area, label: "Mirada", widget: select, options: [{ label: Comercial, value: com }, { label: Financiera, value: fin }, { label: Publicitaria, value: pub }, { label: Diseño, value: dis }], required: false }
               - { name: descripcion, label: "Qué hace", widget: text }
               - { name: telefono, label: "Teléfono (opcional)", widget: string, required: false }
               - { name: email, label: "Email (opcional)", widget: string, required: false }
@@ -130,7 +131,8 @@ collections:
         label: "Servicios, niveles, áreas y alianza"
         file: content/servicios.json
         fields:
-          - { name: titulo, label: Título, widget: string }
+          - { name: nivelesKick, label: "Volanta de niveles", widget: string, required: false }
+          - { name: titulo, label: "Título de niveles", widget: string }
           - name: entrada
             label: "Puerta de entrada (Diagnóstico)"
             widget: object
@@ -149,7 +151,8 @@ collections:
               - { name: suma, label: "Prefijo (ej. Todo lo anterior +)", widget: string, required: false }
               - { name: texto, label: Texto, widget: text }
           - { name: regla, label: "Regla de oro", widget: text }
-          - { name: areasTitulo, label: "Título de las áreas", widget: string }
+          - { name: serviciosTitulo, label: "Título de servicios", widget: string, required: false }
+          - { name: serviciosAcento, label: "Título de servicios (parte en itálica)", widget: string, required: false }
           - name: grupos
             label: Áreas de trabajo
             widget: list
