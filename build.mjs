@@ -33,12 +33,16 @@ const waLabel = "Agendá una reunión por WhatsApp";
 const servicesHtml = grupos
   .map(
     (g, i) => `
-    <article class="group reveal" id="grupo-${esc(g.id)}">
-      <header class="group__head">
-        <span class="group__num">0${i + 1}</span>
-        <h3 class="group__title">${esc(g.nombre)}</h3>
-        <p class="group__lead">${esc(g.bajada)}</p>
-      </header>
+    <details class="group reveal" id="grupo-${esc(g.id)}" open>
+      <summary class="group__head">
+        <span class="group__num">/0${i + 1}</span>
+        <span class="group__titles">
+          <h3 class="group__title">${esc(g.nombre)}</h3>
+          <span class="group__lead">${esc(g.bajada)}</span>
+        </span>
+        <span class="group__count">${g.servicios.length}</span>
+        <span class="faq__plus" aria-hidden="true"></span>
+      </summary>
       <ul class="svc-list">
         ${g.servicios
           .map(
@@ -52,7 +56,7 @@ const servicesHtml = grupos
           )
           .join("")}
       </ul>
-    </article>`
+    </details>`
   )
   .join("");
 
@@ -223,6 +227,7 @@ ${pixel}
     </nav>
     ${wa("nav", "Agendá una reunión", { cls: "btn btn--small btn--primary nav__cta" })}
   </div>
+  <span class="nav__progress" aria-hidden="true"></span>
 </header>
 
 <main id="main">
@@ -241,11 +246,12 @@ ${pixel}
   </section>
 
   <section class="value" data-section="propuesta">
-    <div class="wrap value__grid">
-      <div>
-        <p class="kicker">Propuesta</p>
-        <h2 class="h2">No somos un servicio suelto. <em>Somos tu equipo.</em></h2>
-      </div>
+    <div class="wrap">
+      <p class="kicker">Propuesta</p>
+      <h2 class="statement">
+        <span class="statement__a">No somos un servicio suelto.</span>
+        <span class="statement__b"><span class="statement__rule" aria-hidden="true"></span><em>Somos tu equipo.</em></span>
+      </h2>
       <div class="value__text reveal">
         <p>La mayoría de los negocios terminan coordinando a un diseñador, un community manager, alguien de anuncios y un contador que no hablan entre sí. En Épico resolvemos el problema completo: <strong>del posicionamiento a los números</strong>, con una sola estrategia y un solo interlocutor.</p>
         <ul class="value__pts">
@@ -258,31 +264,31 @@ ${pixel}
   </section>
 
   <section class="services" id="servicios" data-section="servicios">
-    <div class="wrap">
-      <div class="section-head">
+    <div class="wrap services__layout">
+      <aside class="services__aside">
         <p class="kicker">Servicios</p>
         <h2 class="h2">Todo lo que tu negocio necesita, <em>ordenado.</em></h2>
-      </div>
-      <div class="groups">${servicesHtml}</div>
-      <div class="cta-band reveal">
-        <p>¿No sabés por dónde empezar? <em>Lo vemos juntos.</em></p>
+        <p class="services__cta-text">¿No sabés por dónde empezar? <em>Lo vemos juntos.</em></p>
         ${wa("servicios", waLabel)}
-      </div>
+      </aside>
+      <div class="groups">${servicesHtml}</div>
     </div>
   </section>
 
-  <section class="cases" id="casos" data-section="casos">
+  <section class="cases panel" id="casos" data-section="casos">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">Casos de éxito</p>
-        <h2 class="h2">Lo que ya <em>hicimos.</em></h2>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="kicker">Casos de éxito</p>
+          <h2 class="h2">Lo que ya <em>hicimos.</em></h2>
+        </div>
+        <div class="section-head__side">
+          <p>¿Querés ser el próximo caso? <em>Hablemos.</em></p>
+          ${wa("casos", waLabel)}
+        </div>
       </div>
       ${logosHtml}
-      <div class="cases__grid">${casesHtml}</div>
-      <div class="cta-band cta-band--dark reveal">
-        <p>¿Querés ser el próximo caso? <em>Hablemos.</em></p>
-        ${wa("casos", waLabel)}
-      </div>
+      <div class="cases__grid" tabindex="0" aria-label="Casos de éxito (deslizá para ver más)">${casesHtml}</div>
     </div>
   </section>
 
@@ -317,7 +323,7 @@ ${pixel}
     </div>
   </section>
 
-  <section class="closing" id="contacto" data-section="contacto">
+  <section class="closing panel panel--bottom" id="contacto" data-section="contacto">
     <div class="wrap closing__inner">
       <h2 class="closing__title">Hagamos algo <em>épico.</em></h2>
       <p class="closing__lead">Contanos en qué está tu negocio y coordinamos una reunión, presencial en Córdoba o por videollamada desde donde estés.</p>
@@ -337,7 +343,7 @@ ${pixel}
   </section>
 </main>
 
-<footer class="footer">
+<footer class="footer panel panel--foot">
   <div class="wrap footer__inner">
     <a href="#top" class="brand">${wordmark(30)}</a>
     <p>© ${new Date().getFullYear()} Épico Consultora · ${esc(site.direccion)}, ${esc(site.ciudad)}</p>
