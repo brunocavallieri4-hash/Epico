@@ -153,24 +153,31 @@ const casesHtml = casos
         ${wa("casos", "Hablemos", { cls: "mini" })}
       </div>
     </article>`;
+    const n = String(i + 1).padStart(2, "0");
+    const src = c.imagen ? `${esc(c.imagen)}${existsSync("src/" + c.imagen) ? "?v=" + ver(c.imagen) : ""}` : "";
+    const alt = `Trabajo de ÉPICO para ${esc(c.cliente)}`;
+    const media = !c.imagen
+      ? `<span class="case__ph"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 60a40 40 0 0 1 80 0" /><path d="M100 60a40 40 0 0 1-80 0" /></svg><em>${esc(c.cliente)}</em></span>`
+      : c.formato === "celular"
+      ? `<div class="phone"><img src="${src}" alt="${alt}: su web en el celular" loading="lazy" decoding="async"></div>`
+      : `<img class="case__img" src="${src}" alt="${alt}" loading="lazy" decoding="async"${c.foco ? ` style="object-position:${esc(c.foco)}"` : ""}>`;
+    const pasos = [
+      c.desafio && ["El punto de partida", c.desafio, ""],
+      c.solucion && ["La travesía", c.solucion, ""],
+      c.resultado && ["La conquista", c.resultado, " class=\"win\""],
+    ].filter(Boolean);
     return `
-    <article class="case${draft ? " case--draft" : ""}" data-case="${esc(c.cliente)}">
-      <div class="case__media">${
-        c.imagen
-          ? `<img src="${esc(c.imagen)}${existsSync("src/" + c.imagen) ? "?v=" + ver(c.imagen) : ""}" alt="Trabajo de ÉPICO para ${esc(c.cliente)}" loading="lazy" decoding="async" width="1000" height="1000">`
-          : `<span class="case__ph"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 60a40 40 0 0 1 80 0" /><path d="M100 60a40 40 0 0 1-80 0" /></svg><em>${draft ? "Caso en preparación" : esc(c.cliente)}</em></span>`
-      }</div>
+    <article class="case" data-case="${esc(c.cliente)}">
+      <div class="case__media${c.formato === "celular" ? " case__media--phone" : ""}"${c.fondo ? ` style="--fondo:${esc(c.fondo)}"` : ""}>
+        ${media}
+      </div>
       <div class="case__body">
-        <p class="case__meta">Capítulo ${String(i + 1).padStart(2, "0")} · ${esc(c.rubro)}</p>
+        <p class="case__meta"><span class="case__n" aria-hidden="true">${n}</span>${esc(c.rubro)}</p>
         <h3>${esc(c.cliente)}</h3>
-        <dl>
-          ${c.desafio ? `<div><dt>El punto de partida</dt><dd>${esc(c.desafio)}</dd></div>` : ""}
-          ${c.solucion ? `<div><dt>La travesía</dt><dd>${esc(c.solucion)}</dd></div>` : ""}
-          ${c.resultado ? `<div class="case__result"><dt>La conquista</dt><dd>${esc(c.resultado)}</dd></div>` : ""}
-        </dl>
-        <ul class="pills">${(c.servicios || []).map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
+        <ol class="case__path">${pasos.map(([t, txt, cls]) => `<li${cls}><small>${t}</small><p>${esc(txt)}</p></li>`).join("")}</ol>
+        <ul class="pills">${(c.servicios || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
         ${c.testimonio ? `<blockquote>“${esc(c.testimonio)}”${c.autor ? `<cite>${esc(c.autor)}</cite>` : ""}</blockquote>` : ""}
-        ${draft ? "" : wa("caso", "Quiero algo así", { extra: { caso: c.cliente }, cls: "mini" })}
+        ${wa("caso", "Quiero algo así", { extra: { caso: c.cliente }, cls: "mini" })}
       </div>
     </article>`;
   })

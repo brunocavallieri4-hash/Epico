@@ -14,7 +14,8 @@
         "Marketing mensual"
       ],
       "testimonio": "",
-      "autor": ""
+      "autor": "",
+      "foco": "50% 62%"
     },
     {
       "borrador": false,
@@ -28,7 +29,8 @@
         "Branding"
       ],
       "testimonio": "",
-      "autor": ""
+      "autor": "",
+      "foco": "50% 20%"
     },
     {
       "borrador": false,
@@ -44,7 +46,9 @@
         "Google Ads"
       ],
       "testimonio": "",
-      "autor": ""
+      "autor": "",
+      "formato": "celular",
+      "fondo": "#F2E3A6"
     }
   ],
   "logos": [],

@@ -203,7 +203,10 @@ collections:
               - { name: borrador, label: "Espacio reservado (oculta el botón de WhatsApp)", widget: boolean, default: false }
               - { name: cliente, label: Cliente, widget: string }
               - { name: rubro, label: Rubro, widget: string }
-              - { name: imagen, label: "Logo o foto", widget: image, required: false }
+              - { name: imagen, label: "Imagen", widget: image, required: false }
+              - { name: formato, label: "Cómo mostrar la imagen", widget: select, options: [{ label: "Foto a sangre", value: "" }, { label: "Captura dentro de un celular", value: celular }], required: false }
+              - { name: fondo, label: "Color de fondo (solo para celular, ej. #F2E3A6)", widget: string, required: false }
+              - { name: foco, label: "Punto de foco de la foto (ej. 50% 20% = centro, arriba)", widget: string, required: false }
               - { name: desafio, label: "El punto de partida", widget: text, required: false }
               - { name: solucion, label: "La travesía (qué hicimos)", widget: text, required: false }
               - { name: resultado, label: "La conquista (resultado con números; si queda vacío no se muestra)", widget: string, required: false }
