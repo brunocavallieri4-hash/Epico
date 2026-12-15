@@ -43,7 +43,7 @@ const sociosHtml = equipo.personas
   .map(
     (p) => `
     <figure class="socio" tabindex="0" data-area="${esc(p.area || "")}">
-      ${p.foto ? `<img src="${esc(p.foto)}" alt="${esc(p.corto || p.nombre)}, ${esc(p.rol)} de ÉPICO" width="720" height="960" loading="lazy" decoding="async">` : `<div class="socio__ph"><img src="img/logo-e.png" alt="" width="120" height="120"></div>`}
+      ${p.foto ? `<img src="${esc(p.foto)}${existsSync("src/" + p.foto) ? "?v=" + ver(p.foto) : ""}" alt="${esc(p.corto || p.nombre)}, ${esc(p.rol)} de ÉPICO" width="720" height="960" loading="lazy" decoding="async">` : `<div class="socio__ph"><img src="img/logo-e.png" alt="" width="120" height="120"></div>`}
       <figcaption class="base"><b>${esc(p.corto || p.nombre)}</b><span>${esc(p.rol)}</span></figcaption>
       <div class="pinta" aria-hidden="true"></div>
       <div class="info">
@@ -157,7 +157,7 @@ const casesHtml = casos
     <article class="case${draft ? " case--draft" : ""}" data-case="${esc(c.cliente)}">
       <div class="case__media">${
         c.imagen
-          ? `<img src="${esc(c.imagen)}" alt="Trabajo de ÉPICO para ${esc(c.cliente)}" loading="lazy" decoding="async" width="1200" height="750">`
+          ? `<img src="${esc(c.imagen)}${existsSync("src/" + c.imagen) ? "?v=" + ver(c.imagen) : ""}" alt="Trabajo de ÉPICO para ${esc(c.cliente)}" loading="lazy" decoding="async" width="1200" height="750">`
           : `<span class="case__ph"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 60a40 40 0 0 1 80 0" /><path d="M100 60a40 40 0 0 1-80 0" /></svg><em>${draft ? "Caso en preparación" : esc(c.cliente)}</em></span>`
       }</div>
       <div class="case__body">
