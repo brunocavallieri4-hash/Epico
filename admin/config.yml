@@ -204,9 +204,9 @@ collections:
               - { name: cliente, label: Cliente, widget: string }
               - { name: rubro, label: Rubro, widget: string }
               - { name: imagen, label: "Logo o foto", widget: image, required: false }
-              - { name: desafio, label: "El punto de partida", widget: text }
-              - { name: solucion, label: "La travesía (qué hicimos)", widget: text }
-              - { name: resultado, label: "La conquista (resultado con números)", widget: string }
+              - { name: desafio, label: "El punto de partida", widget: text, required: false }
+              - { name: solucion, label: "La travesía (qué hicimos)", widget: text, required: false }
+              - { name: resultado, label: "La conquista (resultado con números; si queda vacío no se muestra)", widget: string, required: false }
               - { name: servicios, label: Servicios usados, widget: list }
               - { name: testimonio, label: "Testimonio (opcional)", widget: text, required: false }
               - { name: autor, label: "Autor del testimonio", widget: string, required: false }

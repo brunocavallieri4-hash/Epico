@@ -1,6 +1,36 @@
 {
   "casos": [
     {
+      "borrador": false,
+      "cliente": "Cava di Pasta",
+      "rubro": "Gastronomía",
+      "imagen": "img/casos/cava-di-pasta.jpg",
+      "desafio": "Una marca que tenía que nacer desde cero.",
+      "solucion": "Servicio integral: creación y registro de la marca, y marketing mensual en diversos canales.",
+      "resultado": "",
+      "servicios": [
+        "Branding",
+        "Registro de marca",
+        "Marketing mensual"
+      ],
+      "testimonio": "",
+      "autor": ""
+    },
+    {
+      "borrador": false,
+      "cliente": "Proxem Alarmas",
+      "rubro": "Seguridad y monitoreo",
+      "imagen": "img/casos/proxem-alarmas.jpg",
+      "desafio": "Una marca de seguridad que tenía que transmitir confianza.",
+      "solucion": "Servicio completo de branding.",
+      "resultado": "",
+      "servicios": [
+        "Branding"
+      ],
+      "testimonio": "",
+      "autor": ""
+    },
+    {
       "borrador": true,
       "cliente": "Cliente a confirmar",
       "rubro": "Rubro",
@@ -11,36 +41,6 @@
       "servicios": [
         "Branding",
         "Community management"
-      ],
-      "testimonio": "",
-      "autor": ""
-    },
-    {
-      "borrador": true,
-      "cliente": "Cliente a confirmar",
-      "rubro": "Rubro",
-      "imagen": "",
-      "desafio": "Espacio reservado para el desafío del cliente.",
-      "solucion": "Espacio reservado para lo que hizo ÉPICO.",
-      "resultado": "Resultado a confirmar",
-      "servicios": [
-        "Meta Ads / Google Ads",
-        "Creación web"
-      ],
-      "testimonio": "",
-      "autor": ""
-    },
-    {
-      "borrador": true,
-      "cliente": "Cliente a confirmar",
-      "rubro": "Rubro",
-      "imagen": "",
-      "desafio": "Espacio reservado para el desafío del cliente.",
-      "solucion": "Espacio reservado para lo que hizo ÉPICO.",
-      "resultado": "Resultado a confirmar",
-      "servicios": [
-        "Dirección comercial",
-        "Finanzas"
       ],
       "testimonio": "",
       "autor": ""

@@ -142,20 +142,31 @@ const allyHtml = allies
 const casesHtml = casos
   .map((c, i) => {
     const draft = c.borrador;
+    if (draft)
+      return `
+    <article class="case case--draft">
+      <div class="case__media"><span class="case__ph"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 60a40 40 0 0 1 80 0" /><path d="M100 60a40 40 0 0 1-80 0" /></svg><em>Próximamente</em></span></div>
+      <div class="case__body">
+        <p class="case__meta">Capítulo ${String(i + 1).padStart(2, "0")}</p>
+        <h3>El próximo capítulo</h3>
+        <p class="muted">Estamos terminando de escribir esta historia. ¿Querés que la próxima sea la tuya?</p>
+        ${wa("casos", "Hablemos", { cls: "mini" })}
+      </div>
+    </article>`;
     return `
     <article class="case${draft ? " case--draft" : ""}" data-case="${esc(c.cliente)}">
       <div class="case__media">${
         c.imagen
-          ? `<img src="${esc(c.imagen)}" alt="Trabajo de ÉPICO para ${esc(c.cliente)}" loading="lazy" decoding="async" width="640" height="420">`
+          ? `<img src="${esc(c.imagen)}" alt="Trabajo de ÉPICO para ${esc(c.cliente)}" loading="lazy" decoding="async" width="1200" height="750">`
           : `<span class="case__ph"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 60a40 40 0 0 1 80 0" /><path d="M100 60a40 40 0 0 1-80 0" /></svg><em>${draft ? "Caso en preparación" : esc(c.cliente)}</em></span>`
       }</div>
       <div class="case__body">
         <p class="case__meta">Capítulo ${String(i + 1).padStart(2, "0")} · ${esc(c.rubro)}</p>
         <h3>${esc(c.cliente)}</h3>
         <dl>
-          <div><dt>El punto de partida</dt><dd>${esc(c.desafio)}</dd></div>
-          <div><dt>La travesía</dt><dd>${esc(c.solucion)}</dd></div>
-          <div class="case__result"><dt>La conquista</dt><dd>${esc(c.resultado)}</dd></div>
+          ${c.desafio ? `<div><dt>El punto de partida</dt><dd>${esc(c.desafio)}</dd></div>` : ""}
+          ${c.solucion ? `<div><dt>La travesía</dt><dd>${esc(c.solucion)}</dd></div>` : ""}
+          ${c.resultado ? `<div class="case__result"><dt>La conquista</dt><dd>${esc(c.resultado)}</dd></div>` : ""}
         </dl>
         <ul class="pills">${(c.servicios || []).map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
         ${c.testimonio ? `<blockquote>“${esc(c.testimonio)}”${c.autor ? `<cite>${esc(c.autor)}</cite>` : ""}</blockquote>` : ""}
