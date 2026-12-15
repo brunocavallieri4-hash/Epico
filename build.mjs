@@ -157,7 +157,7 @@ const casesHtml = casos
     <article class="case${draft ? " case--draft" : ""}" data-case="${esc(c.cliente)}">
       <div class="case__media">${
         c.imagen
-          ? (() => { const src = `${esc(c.imagen)}${existsSync("src/" + c.imagen) ? "?v=" + ver(c.imagen) : ""}`; return `<img class="case__bg" src="${src}" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="case__img" src="${src}" alt="Trabajo de ÉPICO para ${esc(c.cliente)}" loading="lazy" decoding="async">`; })()
+          ? `<img src="${esc(c.imagen)}${existsSync("src/" + c.imagen) ? "?v=" + ver(c.imagen) : ""}" alt="Trabajo de ÉPICO para ${esc(c.cliente)}" loading="lazy" decoding="async" width="1200" height="750">`
           : `<span class="case__ph"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 60a40 40 0 0 1 80 0" /><path d="M100 60a40 40 0 0 1-80 0" /></svg><em>${draft ? "Caso en preparación" : esc(c.cliente)}</em></span>`
       }</div>
       <div class="case__body">
