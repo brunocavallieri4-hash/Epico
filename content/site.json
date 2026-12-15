@@ -23,24 +23,24 @@
     "cierre": "Estrategia comercial, financiera y de comunicación, en un solo equipo."
   },
   "mensajes": {
-    "hero": "Hola ÉPICO, quiero pedir una consultoría para mi negocio.",
-    "nav": "Hola ÉPICO, quiero pedir una consultoría para mi negocio.",
+    "hero": "Hola ÉPICO, quiero hacer una consulta sobre mi negocio.",
+    "nav": "Hola ÉPICO, quiero hacer una consulta sobre mi negocio.",
     "socio": "Hola {socio}, vi la web de ÉPICO y quiero hacerte una consulta.",
     "diagnostico": "Hola ÉPICO, quiero pedir un Diagnóstico ÉPICO para mi negocio.",
     "nivel": "Hola ÉPICO, quiero saber más sobre el nivel {servicio}.",
     "servicio": "Hola ÉPICO, quiero consultar por {servicio}.",
     "caso": "Hola ÉPICO, vi el caso de {caso} y quiero algo así para mi negocio.",
-    "casos": "Hola ÉPICO, vi sus casos y quiero pedir una consultoría.",
-    "cierre": "Hola ÉPICO, quiero pedir una consultoría para mi negocio.",
+    "casos": "Hola ÉPICO, vi sus casos y quiero hacer una consulta.",
+    "cierre": "Hola ÉPICO, quiero hacer una consulta sobre mi negocio.",
     "flotante": "Hola ÉPICO, les escribo desde la sección {seccion} de su web.",
-    "servicios": "Hola ÉPICO, vi sus servicios y quiero pedir una consultoría."
+    "servicios": "Hola ÉPICO, vi sus servicios y quiero hacer una consulta."
   },
   "cinta": [
     "Cada negocio tiene su épica",
     "Tres socios, tres miradas",
     "Comercial",
-    "Financiera",
     "Publicitaria",
+    "Diseño",
     "Sentémonos a mirar tus números"
   ],
   "whatsappTexto": "+54 9 3513 25-1004"

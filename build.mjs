@@ -29,7 +29,7 @@ const wa = (origen, label, { extra = {}, cls = "btn wa" } = {}) => {
 };
 const wordmark = (h = 36, cls = "logo") =>
   `<img class="${cls}" src="img/logo-epico.png" height="${h}" width="${Math.round((h * 740) / 264)}" alt="ÉPICO">`;
-const CTA = "Pedí tu consultoría";
+const CTA = "Pedí tu consulta";
 
 /* ---------- Secciones ---------- */
 const cintaUno = (site.cinta || []).map((f) => `<span>${esc(f)}</span><i>·</i>`).join("");
@@ -401,7 +401,7 @@ ${pixel}
     <div class="in">
       <div>
         <h2>¿Qué te frena hoy para vender más?</h2>
-        <p class="lead">Contanos. Arrancamos con una consultoría para conocer tu negocio y ver por dónde empezar.</p>
+        <p class="lead">Contanos. Arrancamos con una charla para conocer tu negocio y ver por dónde empezar.</p>
       </div>
       <div class="side">
         ${wa("cierre", CTA, { cls: "btn black" })}
