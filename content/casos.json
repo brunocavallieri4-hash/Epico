@@ -31,16 +31,17 @@
       "autor": ""
     },
     {
-      "borrador": true,
-      "cliente": "Cliente a confirmar",
-      "rubro": "Rubro",
-      "imagen": "",
-      "desafio": "Espacio reservado para el desafío del cliente.",
-      "solucion": "Espacio reservado para lo que hizo ÉPICO.",
-      "resultado": "Resultado a confirmar",
+      "borrador": false,
+      "cliente": "Veterinaria Alem",
+      "rubro": "Veterinaria y pet shop",
+      "imagen": "img/casos/veterinaria-alem.jpg",
+      "desafio": "Una tienda online que tenía que vender más y llegar a nuevos clientes.",
+      "solucion": "Actualización de la web y campañas en Meta Ads y Google Ads.",
+      "resultado": "",
       "servicios": [
-        "Branding",
-        "Community management"
+        "Creación web",
+        "Meta Ads",
+        "Google Ads"
       ],
       "testimonio": "",
       "autor": ""
