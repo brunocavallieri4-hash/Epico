@@ -166,15 +166,19 @@ const casesHtml = casos
       c.solucion && ["La travesía", c.solucion, ""],
       c.resultado && ["La conquista", c.resultado, " class=\"win\""],
     ].filter(Boolean);
+    const mcls = `case__media${c.formato === "celular" ? " case__media--phone" : ""}`;
+    const mstyle = c.fondo ? ` style="--fondo:${esc(c.fondo)}"` : "";
+    const go = c.link ? `<span class="case__go">${esc(c.linkTexto || "Ver más")} <span aria-hidden="true">↗</span></span>` : "";
+    const mediaBox = c.link
+      ? `<a class="${mcls}" href="${esc(c.link)}" target="_blank" rel="noopener" data-case-link="${esc(c.cliente)}" aria-label="${esc(c.linkTexto || "Ver más")} de ${esc(c.cliente)} (se abre en otra pestaña)"${mstyle}>${media}${go}</a>`
+      : `<div class="${mcls}"${mstyle}>${media}</div>`;
     return `
     <article class="case" data-case="${esc(c.cliente)}">
-      <div class="case__media${c.formato === "celular" ? " case__media--phone" : ""}"${c.fondo ? ` style="--fondo:${esc(c.fondo)}"` : ""}>
-        ${media}
-      </div>
+      ${mediaBox}
       <div class="case__body">
         <p class="case__meta"><span class="case__n" aria-hidden="true">${n}</span>${esc(c.rubro)}</p>
         <h3>${esc(c.cliente)}</h3>
-        <ol class="case__path">${pasos.map(([t, txt, cls]) => `<li${cls}><small>${t}</small><p>${esc(txt)}</p></li>`).join("")}</ol>
+        <ol class="case__path${pasos.length === 1 ? " case__path--one" : ""}">${pasos.map(([t, txt, cls]) => `<li${cls}><small>${t}</small><p>${esc(txt)}</p></li>`).join("")}</ol>
         <ul class="pills">${(c.servicios || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
         ${c.testimonio ? `<blockquote>“${esc(c.testimonio)}”${c.autor ? `<cite>${esc(c.autor)}</cite>` : ""}</blockquote>` : ""}
         ${wa("caso", "Quiero algo así", { extra: { caso: c.cliente }, cls: "mini" })}

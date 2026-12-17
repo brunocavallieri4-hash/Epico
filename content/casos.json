@@ -2,35 +2,42 @@
   "casos": [
     {
       "borrador": false,
-      "cliente": "Cava di Pasta",
-      "rubro": "Gastronomía",
-      "imagen": "img/casos/cava-di-pasta.jpg",
-      "desafio": "Una marca que tenía que nacer desde cero.",
-      "solucion": "Servicio integral: creación y registro de la marca, y marketing mensual en diversos canales.",
+      "cliente": "Laura Posada",
+      "rubro": "Moda circular",
+      "imagen": "img/casos/laura-posada.jpg",
+      "formato": "celular",
+      "fondo": "#1F8F80",
+      "link": "https://www.instagram.com/lauraposadaoficial/",
+      "linkTexto": "Ver Instagram",
+      "desafio": "",
+      "solucion": "Desarrollo de la estrategia integral de comunicación para todas las redes sociales del ecosistema de la empresa.",
       "resultado": "",
       "servicios": [
-        "Branding",
-        "Registro de marca",
-        "Marketing mensual"
+        "Estrategia de comunicación",
+        "Community management",
+        "Redes sociales"
       ],
       "testimonio": "",
-      "autor": "",
-      "foco": "50% 62%"
+      "autor": ""
     },
     {
       "borrador": false,
-      "cliente": "Proxem Alarmas",
-      "rubro": "Seguridad y monitoreo",
-      "imagen": "img/casos/proxem-alarmas.jpg",
-      "desafio": "Una marca de seguridad que tenía que transmitir confianza.",
-      "solucion": "Servicio completo de branding.",
+      "cliente": "NEXO",
+      "rubro": "Infraestructura deportiva",
+      "imagen": "img/casos/nexo.jpg",
+      "foco": "50% 50%",
+      "link": "casos/nexo-manual-de-marca.pdf",
+      "linkTexto": "Ver el manual de marca",
+      "desafio": "",
+      "solucion": "Transformamos una visión de negocio en una marca con identidad, personalidad y dirección estratégica. Desde la conceptualización hasta el desarrollo de su universo visual y comunicacional, construimos una herramienta de posicionamiento que potencia su valor percibido, fortalece su competitividad y acompaña sus objetivos comerciales.",
       "resultado": "",
       "servicios": [
-        "Branding"
+        "Branding",
+        "Identidad visual",
+        "Manual de marca"
       ],
       "testimonio": "",
-      "autor": "",
-      "foco": "50% 20%"
+      "autor": ""
     },
     {
       "borrador": false,
@@ -48,7 +55,9 @@
       "testimonio": "",
       "autor": "",
       "formato": "celular",
-      "fondo": "#F2E3A6"
+      "fondo": "#F2E3A6",
+      "link": "https://www.veterinariaalem.com/",
+      "linkTexto": "Ver la web"
     }
   ],
   "logos": [],

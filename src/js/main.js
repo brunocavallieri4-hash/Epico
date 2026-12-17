@@ -64,6 +64,7 @@
   });
   qrWeb && qrWeb.addEventListener("click", () => track("whatsapp_web_open"));
   dialog && dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+  document.querySelectorAll("[data-case-link]").forEach((l) => l.addEventListener("click", () => track("case_link_click", { case_name: l.dataset.caseLink })));
   document.querySelectorAll("[data-partner]").forEach((l) => l.addEventListener("click", () => track("partner_click", { partner: l.dataset.partner })));
 
   /* ---------- Socios: el círculo se abre desde donde está el mouse ---------- */
