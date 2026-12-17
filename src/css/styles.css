@@ -37,6 +37,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .dark .muted { color: #b9b4c0; }
 .top { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: end; justify-content: space-between; }
 .top > p { max-width: 24em; }
+@media (min-width: 900px) { .top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 22em); gap: 48px; } .top > p { text-align: right; } }
 
 /* Botones */
 .btn { position: relative; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 12px 22px; border-radius: 999px; font: 600 16px/1.2 var(--sans); text-decoration: none; border: 0; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s, background 0.2s; }
@@ -296,6 +297,15 @@ a.case__media:focus-visible { outline: 3px solid var(--naranja); outline-offset:
 .case__path.case__path--one::before { display: none; }
 .case__path.case__path--one li { padding-left: 0; }
 .case__path.case__path--one li::before { display: none; }
+/* Web en una computadora */
+.laptop { position: absolute; left: 50%; top: 50%; width: 82%; transform: translate(-50%, -46%); transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); filter: drop-shadow(0 26px 40px rgba(22, 21, 28, 0.28)); }
+.case:hover .laptop { transform: translate(-50%, -48%) scale(1.02); }
+.laptop__screen { position: relative; aspect-ratio: 16 / 10; padding: 2.2% 2.2% 2.6%; background: var(--negro); border-radius: 14px 14px 4px 4px; }
+.laptop__screen::before { content: ""; position: absolute; top: 0.8%; left: 50%; width: 5px; height: 5px; border-radius: 50%; background: #3a3842; transform: translateX(-50%); }
+.laptop__screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 3px; background: #fff; }
+.laptop__base { position: relative; height: 0; padding-bottom: 3.4%; margin: 0 -7%; background: linear-gradient(#d9d5cd, #b9b4ab); border-radius: 0 0 12px 12px / 0 0 60% 60%; }
+.laptop__base::before { content: ""; position: absolute; left: 50%; top: 0; width: 16%; height: 40%; transform: translateX(-50%); background: #a9a49b; border-radius: 0 0 8px 8px; }
+@media (max-width: 900px) { .case__go { right: 10px; bottom: 10px; padding: 6px 12px; font-size: 13px; } .laptop { width: 86%; transform: translate(-50%, -54%); } .case:hover .laptop { transform: translate(-50%, -55%) scale(1.02); } .laptop__screen { border-radius: 10px 10px 3px 3px; } }
 .case__body { display: flex; flex-direction: column; gap: 18px; }
 .case__meta { display: flex; align-items: baseline; gap: 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--naranja-txt); }
 .case__n { font: italic 400 clamp(44px, 5vw, 64px)/0.8 var(--serif); letter-spacing: 0; color: var(--negro); }

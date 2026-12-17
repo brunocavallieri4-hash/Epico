@@ -206,8 +206,8 @@ collections:
               - { name: imagen, label: "Imagen", widget: image, required: false }
               - { name: link, label: "Link al hacer clic en la imagen (web, Instagram o PDF)", widget: string, required: false }
               - { name: linkTexto, label: "Texto del botón sobre la imagen (ej. Ver la web)", widget: string, required: false }
-              - { name: formato, label: "Cómo mostrar la imagen", widget: select, options: [{ label: "Foto a sangre", value: "" }, { label: "Captura dentro de un celular", value: celular }], required: false }
-              - { name: fondo, label: "Color de fondo (solo para celular, ej. #F2E3A6)", widget: string, required: false }
+              - { name: formato, label: "Cómo mostrar la imagen", widget: select, options: [{ label: "Foto a sangre", value: "" }, { label: "Captura dentro de un celular", value: celular }, { label: "Captura dentro de una computadora", value: compu }], required: false }
+              - { name: fondo, label: "Color de fondo (celular o computadora, ej. #F2E3A6)", widget: string, required: false }
               - { name: foco, label: "Punto de foco de la foto (ej. 50% 20% = centro, arriba)", widget: string, required: false }
               - { name: desafio, label: "El punto de partida", widget: text, required: false }
               - { name: solucion, label: "La travesía (qué hicimos)", widget: text, required: false }

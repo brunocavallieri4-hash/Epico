@@ -158,6 +158,8 @@ const casesHtml = casos
     const alt = `Trabajo de ÉPICO para ${esc(c.cliente)}`;
     const media = !c.imagen
       ? `<span class="case__ph"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 60a40 40 0 0 1 80 0" /><path d="M100 60a40 40 0 0 1-80 0" /></svg><em>${esc(c.cliente)}</em></span>`
+      : c.formato === "compu"
+      ? `<div class="laptop"><div class="laptop__screen"><img src="${src}" alt="${alt}: su web en la computadora" loading="lazy" decoding="async"></div><div class="laptop__base"></div></div>`
       : c.formato === "celular"
       ? `<div class="phone"><img src="${src}" alt="${alt}: su web en el celular" loading="lazy" decoding="async"></div>`
       : `<img class="case__img" src="${src}" alt="${alt}" loading="lazy" decoding="async"${c.foco ? ` style="object-position:${esc(c.foco)}"` : ""}>`;
@@ -166,7 +168,7 @@ const casesHtml = casos
       c.solucion && ["La travesía", c.solucion, ""],
       c.resultado && ["La conquista", c.resultado, " class=\"win\""],
     ].filter(Boolean);
-    const mcls = `case__media${c.formato === "celular" ? " case__media--phone" : ""}`;
+    const mcls = `case__media${c.formato === "celular" || c.formato === "compu" ? " case__media--phone" : ""}`;
     const mstyle = c.fondo ? ` style="--fondo:${esc(c.fondo)}"` : "";
     const go = c.link ? `<span class="case__go">${esc(c.linkTexto || "Ver más")} <span aria-hidden="true">↗</span></span>` : "";
     const mediaBox = c.link
